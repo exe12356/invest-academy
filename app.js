@@ -89,10 +89,63 @@ $$('[data-theme-toggle]').forEach(b => b.addEventListener('click', () => {
 }));
 
 /* ---------- 滚动显现 ---------- */
+/* 单次动画（描线/淡入/生长）在图解滚入视口时重播——否则页面加载瞬间就播完，用户只看到静止结果 */
+const ONE_SHOT = '.drawline,.fadein-el,.growbar';
+const restartOneShots = root => {
+  if (!root || !root.querySelectorAll) return;
+  const els = (root.matches && root.matches(ONE_SHOT)) ? [root, ...root.querySelectorAll(ONE_SHOT)] : [...root.querySelectorAll(ONE_SHOT)];
+  els.forEach(el => {
+    el.style.animation = 'none';
+    void el.getBoundingClientRect();   // 强制 reflow，让动画从头再播
+    el.style.animation = '';
+  });
+};
 const revealIO = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); } });
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); restartOneShots(e.target); revealIO.unobserve(e.target); } });
 }, { threshold: .12, rootMargin: '0px 0px -40px' });
 $$('[data-reveal]').forEach(el => revealIO.observe(el));
+/* 兜底保险：2.5s 后强制显现已位于视口内的元素，防止 IO 失灵导致内容永久隐藏
+   （视口下方的内容仍留给 IntersectionObserver，滚动显现效果不受影响） */
+setTimeout(() => {
+  const vh = innerHeight;
+  $$('[data-reveal]:not(.in)').forEach(el => {
+    if (el.getBoundingClientRect().top < vh) { el.classList.add('in'); restartOneShots(el); }
+  });
+}, 2500);
+
+/* ---------- SVG 兜底修复 ---------- */
+/* ① fill/stroke="var(--x)" 表现属性：部分内核不支持在属性值中解析 CSS 变量，统一复制到内联 style */
+const normalizeSvgVars = root => {
+  if (!root || !root.querySelectorAll) return;
+  const fix = el => {
+    const f = el.getAttribute('fill'), s = el.getAttribute('stroke');
+    if (f && f.indexOf('var(') === 0) el.style.fill = f;
+    if (s && s.indexOf('var(') === 0) el.style.stroke = s;
+  };
+  if (root.nodeType === 1 && root.matches && root.matches('[fill^="var("],[stroke^="var("]')) fix(root);
+  root.querySelectorAll('[fill^="var("],[stroke^="var("]').forEach(fix);
+};
+normalizeSvgVars(document);
+/* ② drawline 按实际路径长度设定 dasharray（共享样式的固定 1200 会让超长路径尾部不可见） */
+const fixDrawline = el => {
+  try {
+    const L = Math.ceil(el.getTotalLength());
+    if (!L || !isFinite(L)) return;
+    el.style.strokeDasharray = L;
+    el.style.strokeDashoffset = L;
+    el.style.animation = 'none';
+    void el.getBoundingClientRect();
+    el.style.animation = '';
+  } catch {}
+};
+$$('.drawline').forEach(fixDrawline);
+/* ③ 动态注入的节点（图表重绘 / 随机游走重放）自动应用上述两项修复 */
+new MutationObserver(muts => muts.forEach(m => m.addedNodes.forEach(n => {
+  if (n.nodeType !== 1) return;
+  normalizeSvgVars(n);
+  if (n.matches && n.matches('.drawline')) fixDrawline(n);
+  n.querySelectorAll('.drawline').forEach(fixDrawline);
+}))).observe(document.body, { childList: true, subtree: true });
 
 /* ---------- 数字滚动 ---------- */
 const ease = t => 1 - Math.pow(1 - t, 3);

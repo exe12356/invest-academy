@@ -124,12 +124,15 @@
     <figure class="figure" style="margin:18px 0 0">
       <span class="fig-badge">图解 · 被咬掉的蛋糕</span>
       <svg viewBox="0 0 620 180" role="img" aria-label="费用逐年咬掉蛋糕的示意">
-        <path class="fadein-el" d="M60 150 A75 75 0 1 1 205 150 Z" fill="rgba(45,214,168,.15)" stroke="var(--mint)" stroke-width="2"/>
-        <text x="132" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 1 年：缺口很小</text>
-        <path class="fadein-el f2" d="M280 150 A75 75 0 1 1 425 150 L370 92 A38 38 0 1 0 335 92 Z" fill="rgba(255,180,84,.15)" stroke="var(--amber)" stroke-width="2"/>
-        <text x="352" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 15 年：半块没了</text>
-        <path class="fadein-el f3" d="M500 150 A75 75 0 0 1 575 75 L537 112 A38 38 0 0 0 500 112 Z" fill="rgba(255,107,129,.15)" stroke="var(--coral)" stroke-width="2"/>
-        <text x="540" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 30 年：只剩一角</text>
+        <circle cx="130" cy="88" r="68" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/>
+        <path class="fadein-el" d="M130 88 L169 32.3 A68 68 0 1 1 141.8 21 Z" fill="rgba(45,214,168,.15)" stroke="var(--mint)" stroke-width="2"/>
+        <text x="130" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 1 年：缺口很小</text>
+        <circle cx="340" cy="88" r="68" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/>
+        <path class="fadein-el f2" d="M340 88 L316.7 151.9 A68 68 0 0 1 351.8 21 Z" fill="rgba(255,180,84,.15)" stroke="var(--amber)" stroke-width="2"/>
+        <text x="340" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 15 年：半块没了</text>
+        <circle cx="550" cy="88" r="68" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/>
+        <path class="fadein-el f3" d="M550 88 L483 76.2 A68 68 0 0 1 561.8 21 Z" fill="rgba(255,107,129,.15)" stroke="var(--coral)" stroke-width="2"/>
+        <text x="550" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 30 年：只剩一角</text>
       </svg>
       <figcaption>示意图：高费率下，<b>回报的复利被费用同步复利地偷走</b>——拖动上面的滑块感受数量级。</figcaption>
     </figure>
@@ -153,7 +156,14 @@
       <circle cx="310" cy="212" r="14" fill="var(--ink-soft)"/>
       <g class="fadein-el"><rect x="284" y="52" width="52" height="34" rx="8" fill="var(--coral)" opacity=".85"/><text x="310" y="45" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">溢价区</text><text x="310" y="74" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">+2%</text></g>
       <g class="fadein-el f2"><rect x="284" y="150" width="52" height="34" rx="8" fill="var(--mint)" opacity=".8"/><text x="310" y="208" fill="var(--mint)" font-size="12" font-weight="700" text-anchor="middle">折价区</text><text x="310" y="172" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">−2%</text></g>
-      <g class="fadein-el f3"><text x="430" y="80" fill="var(--ink-soft)" font-size="12.5">市价 &gt; 净值 = 溢价：等于加价买同样的货</text><text x="430" y="130" fill="var(--ink-soft)" font-size="12.5">市价 &lt; 净值 = 折价：等于打折捡货（可能有因）</text><text x="430" y="180" fill="var(--muted)" font-size="11.5">底层休市、跨时区、情绪激动时温差常变大</text></g>
+      <g class="fadein-el f3">
+        <text x="430" y="66" fill="var(--ink-soft)" font-size="12.5" font-weight="700">市价 &gt; 净值 = 溢价</text>
+        <text x="430" y="86" fill="var(--muted)" font-size="11.5">等于加价买同样的货</text>
+        <text x="430" y="116" fill="var(--ink-soft)" font-size="12.5" font-weight="700">市价 &lt; 净值 = 折价</text>
+        <text x="430" y="136" fill="var(--muted)" font-size="11.5">等于打折捡货（可能有因）</text>
+        <text x="430" y="166" fill="var(--ink-soft)" font-size="12" font-weight="700">底层休市、跨时区或情绪剧烈时</text>
+        <text x="430" y="186" fill="var(--muted)" font-size="11.5">折溢价差异会明显变大</text>
+      </g>
     </svg>
     <figcaption>买入前看一眼 IOPV（参考净值）：<b>溢价 3% 买入，开局就背着 3% 的逆风</b>。</figcaption>
   </figure>

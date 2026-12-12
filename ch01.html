@@ -1,6 +1,16 @@
 <!doctype html><html lang="zh-CN" data-theme="dark"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>第 1 章｜财务地基 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<title>第 1 章｜财务地基 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css">
+<style>
+/* 债务雪球：沿坡道下滚 + 以自身中心缩放（覆写共享 roll 动画的原点与水平轨迹问题） */
+@keyframes rollSlope{
+  0%{transform:translate(0,0) scale(.72)}
+  55%{transform:translate(385px,123px) scale(1.5)}
+  74%{transform:translate(385px,123px) scale(1.5)}
+  100%{transform:translate(0,0) scale(.72)}
+}
+#debtBall{animation:rollSlope 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+</style></head>
 <body data-accent="blue" data-chapter="1">
 <header class="topbar"><div class="wrap topinner">
   <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
@@ -168,7 +178,7 @@
     <svg viewBox="0 0 640 280" role="img" aria-label="债务雪球越滚越大示意图">
       <text x="320" y="28" text-anchor="middle" fill="var(--ink)" font-size="15" font-weight="700" class="fadein-el">高息债务是会自己长大的雪球</text>
       <path d="M50 60 L590 235" class="drawline" stroke="var(--coral)" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <circle cx="85" cy="72" r="16" fill="var(--ink)" opacity=".92" class="snowball"/>
+      <circle id="debtBall" cx="85" cy="72" r="16" fill="var(--ink)" opacity=".92"/>
       <text x="80" y="42" fill="var(--coral)" font-size="13" font-weight="800" class="flame">🔥 年利率 18%</text>
       <text x="205" y="140" fill="var(--ink-soft)" font-size="12.5" class="fadein-el f2">1 年 · 累计利息 ¥3,600</text>
       <text x="355" y="180" fill="var(--ink-soft)" font-size="12.5" class="fadein-el f3">3 年 · ¥12,861</text>
