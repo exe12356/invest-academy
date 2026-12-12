@@ -295,7 +295,7 @@ window.CHARTS = {
            `<text x="${P - 8}" y="${Y(t.y) + 4}" fill="rgba(160,180,255,.55)" font-size="10" text-anchor="end">${t.label}</text>`;
     });
     (o.xTicks || []).forEach(t => {
-      g += `<text x="${X(t.x)}" y="${H - P + 18}" fill="rgba(160,180,255,.55)" font-size="10" text-anchor="middle">${t.label}</text>`;
+      g += `<text x="${X(t.x)}" y="${H - P + 22}" fill="rgba(160,180,255,.55)" font-size="10" text-anchor="middle">${t.label}</text>`;
     });
     o.series.forEach((s, i) => {
       const d = s.pts.map((p, j) => (j ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join(' ');

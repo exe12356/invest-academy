@@ -49,12 +49,12 @@
       <path d="M250 150 L179.7 107.8" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
       <path d="M250 150 L179.7 192.2" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
       <g transform="translate(52 0)"><path class="bob" d="M250 150 L320.3 107.8 A82 82 0 0 1 320.3 192.2 Z" fill="var(--gold)" stroke="rgba(11,16,32,.3)"/></g>
-      <text x="420" y="118" fill="var(--gold)" font-size="13" font-weight="700">你的那一块</text>
-      <text x="420" y="138" fill="var(--muted)" font-size="12">分红（切下来吃）</text>
-      <text x="420" y="158" fill="var(--muted)" font-size="12">+ 留存利润（做大蛋糕）</text>
-      <path class="dashflow" d="M368 148 C 410 148 440 148 468 148" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
-      <rect x="470" y="122" width="96" height="52" rx="12" fill="var(--card-solid)" stroke="var(--line-strong)"/>
-      <text x="518" y="154" fill="var(--ink-soft)" font-size="13" text-anchor="middle">股东钱包</text>
+      <text x="420" y="116" fill="var(--gold)" font-size="12.5" font-weight="700">你的那一块</text>
+      <text x="420" y="138" fill="var(--muted)" font-size="11.5">分红：切下来吃</text>
+      <text x="420" y="160" fill="var(--muted)" font-size="11.5">留存：把蛋糕做大</text>
+      <path class="dashflow" d="M400 148 C 430 148 460 148 502 148" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
+      <rect x="510" y="122" width="100" height="52" rx="12" fill="var(--card-solid)" stroke="var(--line-strong)"/>
+      <text x="560" y="154" fill="var(--ink-soft)" font-size="13" text-anchor="middle">股东钱包</text>
       <text x="250" y="258" fill="var(--muted)" font-size="12" text-anchor="middle">整块蛋糕 = 公司的净利润，切法由股东大会说了算</text>
       <circle class="pulse-ring" cx="250" cy="150" r="40" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
     </svg>
@@ -281,16 +281,145 @@
     <div class="qfeedback"></div>
   </div>
 
+</section>
+
+<!-- ================= 7 看懂 K 线 ================= -->
+  <section class="chapter-section" id="sec-7">
+    <h2>看懂 K 线：一根蜡烛，记录一天的四个价格</h2>
+    <p>前面讲的都是「这家公司值多少钱」。但你打开行情软件，第一眼看到的往往是价格的形状。K 线（蜡烛图）是全球最通用的价格记录方式：它把一天里的四个价格——<b>开盘、收盘、最高、最低</b>——画成一根蜡烛。学会读它，你才知道自己看到的涨跌，具体发生在一天中的哪个位置。</p>
+
+    <div class="block analogy"><span class="block-tag">类比</span>
+      <p>一根 K 线像一天的会议记录：开盘是进门时的分歧，收盘是散会时谈成的价格，最高/最低是争吵最激烈的两个瞬间。<b>它忠实记录当天发生了什么，但不预告明天。</b></p>
+    </div>
+
+    <figure class="figure">
+      <span class="fig-badge">图解 · 一根蜡烛的四个价格</span>
+      <svg viewBox="0 0 620 320" role="img" aria-label="单根K线解剖：最高价、收盘价、开盘价、最低价，以及实体与上下影线">
+        <line x1="70" y1="46" x2="70" y2="272" stroke="var(--line-strong)" stroke-width="1.5"/>
+        <text x="70" y="36" text-anchor="middle" fill="var(--muted)" font-size="10.5">价格</text>
+        <line x1="190" y1="58" x2="190" y2="258" stroke="var(--coral)" stroke-width="3" stroke-linecap="round" class="drawline"/>
+        <rect x="166" y="118" width="48" height="82" rx="3" fill="var(--coral)" opacity=".9" class="fadein-el"/>
+        <g font-size="11.5" fill="var(--ink-soft)">
+          <line x1="196" y1="58" x2="300" y2="58" stroke="var(--line)" stroke-dasharray="3 4"/><text x="306" y="62">最高价 · 一天里最贵的成交</text>
+          <line x1="216" y1="118" x2="300" y2="118" stroke="var(--line)" stroke-dasharray="3 4"/><text x="306" y="122">收盘价 · 收市时的成交</text>
+          <line x1="216" y1="200" x2="300" y2="200" stroke="var(--line)" stroke-dasharray="3 4"/><text x="306" y="204">开盘价 · 开市时的成交</text>
+          <line x1="196" y1="258" x2="300" y2="258" stroke="var(--line)" stroke-dasharray="3 4"/><text x="306" y="262">最低价 · 一天里最便宜的成交</text>
+        </g>
+        <g font-size="11.5" fill="var(--muted)" text-anchor="end">
+          <line x1="186" y1="86" x2="150" y2="86" stroke="var(--line)" stroke-dasharray="3 4"/><text x="144" y="90">上影线：冲高后被卖回</text>
+          <line x1="166" y1="159" x2="128" y2="159" stroke="var(--line)" stroke-dasharray="3 4"/><text x="122" y="163">实体：收盘−开盘</text>
+          <line x1="186" y1="230" x2="150" y2="230" stroke="var(--line)" stroke-dasharray="3 4"/><text x="144" y="234">下影线：砸下去又被接</text>
+        </g>
+        <g font-size="11" fill="var(--muted)">
+          <rect x="96" y="292" width="10" height="10" rx="2" fill="var(--coral)"/>
+          <text x="112" y="301">阳线（收盘 &gt; 开盘）：中国 / 日韩画红</text>
+          <rect x="360" y="292" width="10" height="10" rx="2" fill="var(--mint)"/>
+          <text x="376" y="301">同一根阳线，欧美软件画绿</text>
+        </g>
+      </svg>
+      <figcaption><b>实体</b>是开盘与收盘的距离（当天多空谁赢了），<b>影线</b>是盘中到过、但没守住的价格（谁反抗过）。</figcaption>
+    </figure>
+
+    <div class="block misconception"><span class="block-tag">最容易踩的坑</span>
+      <p><b>颜色约定全世界不统一</b>：中国大陆、日本、韩国、台湾多用<b>红涨绿跌</b>；欧美多用<b>绿涨红跌</b>。同一根上涨的蜡烛，在两边颜色正好相反。看英文软件、海外券商或别人截图时，先确认颜色设置——正确做法永远是<b>比收盘与开盘的关系</b>，而不是只看颜色。</p>
+    </div>
+
+    <div class="widget">
+      <div class="widget-head"><span class="w-ico">🕯️</span><div><h4>蜡烛解剖台</h4><p>拖动四个价格，实体与影线实时重画</p></div></div>
+      <p class="hint">价格刻度 0–130（教学示意）。实体由开盘与收盘决定，上下影线长度单独控制；价格最低到 0，影线到 0 就停住。</p>
+      <div class="slider-row"><div class="slider-label"><span>开盘价</span><output data-bind="cOpen" data-fmt="x">40</output></div>
+        <input type="range" data-var="cOpen" min="0" max="100" step="1" value="40" aria-label="开盘价"></div>
+      <div class="slider-row"><div class="slider-label"><span>收盘价</span><output data-bind="cClose" data-fmt="x">70</output></div>
+        <input type="range" data-var="cClose" min="0" max="100" step="1" value="70" aria-label="收盘价"></div>
+      <div class="slider-row"><div class="slider-label"><span>上影线长度</span><output data-bind="cUp" data-fmt="x">8</output></div>
+        <input type="range" data-var="cUp" min="0" max="30" step="1" value="8" aria-label="上影线长度"></div>
+      <div class="slider-row"><div class="slider-label"><span>下影线长度</span><output data-bind="cDown" data-fmt="x">6</output></div>
+        <input type="range" data-var="cDown" min="0" max="30" step="1" value="6" aria-label="下影线长度"></div>
+      <figure class="figure" style="margin:16px 0 0">
+        <svg id="candleSvg" role="img" aria-label="可调的单根 K 线：实体与上下影线随滑块变化"></svg>
+        <figcaption>把「收盘」拖到「开盘」下方，看它怎样从阳线变成阴线。</figcaption>
+      </figure>
+      <div class="result-panel">
+        <div class="kv"><span class="rlabel">最高价 = 较高者 + 上影</span><span class="big" data-fx="Math.min(130,Math.max({cOpen},{cClose})+{cUp})" data-fmt="x">78</span></div>
+        <div class="kv"><span class="rlabel">最低价 = 较低者 − 下影（不低于 0）</span><span class="big" data-fx="Math.max(0,Math.min({cOpen},{cClose})-{cDown})" data-fmt="x">34</span></div>
+        <div class="kv"><span class="rlabel">实体大小｜收盘−开盘｜</span><span class="big" data-fx="Math.abs({cClose}-{cOpen})" data-fmt="x">30</span></div>
+      </div>
+      <p class="hint" id="candleKind" style="margin:14px 0 0">—</p>
+    </div>
+
+    <h3><span class="h3dot"></span>三种最常见的形状，分别在说什么</h3>
+    <figure class="figure">
+      <span class="fig-badge">图解 · 三种形状</span>
+      <svg viewBox="0 0 620 210" role="img" aria-label="三种蜡烛形态：十字星、长上影、长下影">
+        <text x="310" y="26" text-anchor="middle" fill="var(--muted)" font-size="11.5">影线的长短，记录的是当天多空在哪一段价格上拉锯</text>
+        <line x1="110" y1="64" x2="110" y2="136" stroke="var(--ink-soft)" stroke-width="2.5"/>
+        <rect x="96" y="98" width="28" height="5" rx="2" fill="var(--ink-soft)"/>
+        <text x="110" y="160" text-anchor="middle" fill="var(--ink-soft)" font-size="11.5" font-weight="700">十字星</text>
+        <text x="110" y="178" text-anchor="middle" fill="var(--muted)" font-size="11">开盘≈收盘，僵持</text>
+        <line x1="310" y1="52" x2="310" y2="132" stroke="var(--coral)" stroke-width="2.5"/>
+        <rect x="296" y="100" width="28" height="26" rx="2" fill="var(--coral)" opacity=".9"/>
+        <text x="310" y="160" text-anchor="middle" fill="var(--coral)" font-size="11.5" font-weight="700">长上影</text>
+        <text x="310" y="178" text-anchor="middle" fill="var(--muted)" font-size="11">冲高后被卖回</text>
+        <line x1="510" y1="76" x2="510" y2="152" stroke="var(--mint)" stroke-width="2.5"/>
+        <rect x="496" y="86" width="28" height="22" rx="2" fill="var(--mint)" opacity=".9"/>
+        <text x="510" y="172" text-anchor="middle" fill="var(--mint)" font-size="11.5" font-weight="700">长下影</text>
+        <text x="510" y="190" text-anchor="middle" fill="var(--muted)" font-size="11">砸下去又被接回</text>
+      </svg>
+      <figcaption>形状只是「当天的结果」，不含任何关于明天的信息。</figcaption>
+    </figure>
+
+    <div class="tablewrap"><table>
+      <thead><tr><th>形状</th><th>它记录了当天什么</th><th>它不能说明什么</th></tr></thead>
+      <tbody>
+        <tr><td>大阳线（长实体）</td><td>买方全天占优，收盘接近最高</td><td>明天还会涨——可能已透支，也可能是消息刺激</td></tr>
+        <tr><td>长上影线</td><td>冲高后有人持续卖出，价格被压回</td><td>一定是「主力出货」——也可能只是获利了结或流动性差</td></tr>
+        <tr><td>长下影线</td><td>砸下去后有人接，收盘回到上方</td><td>一定是「底部」——也可能是下跌途中的一次反弹</td></tr>
+        <tr><td>十字星</td><td>开盘≈收盘，多空僵持</td><td>要往哪边变盘——僵持之后向上向下都常见</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="block deep"><span class="block-tag">进阶一步 · K 线的四个正确用法</span>
+      <ol>
+        <li><b>看位置，不看形状</b>：同一根大阳线，在长期低位和连涨之后的高位，含义完全不同。</li>
+        <li><b>配成交量</b>：价格变化要配合柱状量能看——放量的长上影，说明分歧确实大。</li>
+        <li><b>先定周期</b>：日线、周线、分钟线是三种不同的叙事。<b>周期越短，噪声越大。</b></li>
+        <li><b>背景优先</b>：财报、政策、行业消息常常比形态本身更重要；形态是结果，不是原因。</li>
+      </ol>
+    </div>
+
+    <div class="callout warn"><b>一句话原则</b>：K 线是<b>记录工具</b>，不是<b>预测工具</b>。用它读懂「刚刚发生了什么」，而不是用它猜「接下来会怎样」——任何形态的历史胜率都远低于营销话术给人的印象。</div>
+
+    <div class="quiz" data-quiz="ch7-q3"><span class="q-tag">随堂测验 3</span>
+      <h4>某日：开盘 ¥10.00、最高 ¥10.80、最低 ¥9.90、收盘 ¥10.60。这根 K 线是——</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="收盘高于开盘才是阳线；这里开盘 10.00 < 收盘 10.60，方向判断反了。"><span class="letter">A</span><span>阴线，实体 0.60</span></button>
+        <button class="qopt" data-correct="true" data-explain="对。收盘 10.60 > 开盘 10.00，是阳线；实体 = 收盘 − 开盘 = 0.60。最高最低只决定影线：上影 10.80−10.60=0.20，下影 10.00−9.90=0.10。"><span class="letter">B</span><span>阳线，实体 0.60</span></button>
+        <button class="qopt" data-correct="false" data-explain="0.90 是全天振幅（最高−最低），那是影线加实体的总和，不是实体。"><span class="letter">C</span><span>阳线，实体 0.90</span></button>
+        <button class="qopt" data-correct="false" data-explain="实体不是最高减开盘；先把开盘与收盘比一比，差值才是实体。"><span class="letter">D</span><span>阴线，实体 0.80</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+
+    <div class="quiz" data-quiz="ch7-q4"><span class="q-tag">随堂测验 4</span>
+      <h4>海外券商软件里，一根蜡烛是绿色的。你能确定它当天是涨还是跌吗？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="绿色在欧美软件里通常表示上涨，但在中国习惯的软件里表示下跌——颜色被软件设置决定，不能直接读。"><span class="letter">A</span><span>能，绿色代表上涨</span></button>
+        <button class="qopt" data-correct="false" data-explain="反过来同样不成立：同一个绿色，在不同地区/不同软件设置下含义相反。"><span class="letter">B</span><span>能，绿色代表下跌</span></button>
+        <button class="qopt" data-correct="true" data-explain="对。唯一可靠的读法是看收盘与开盘：收盘高于开盘＝上涨。颜色只是约定，先确认软件的配色设置。"><span class="letter">C</span><span>不能，要比较收盘与开盘才能判断</span></button>
+        <button class="qopt" data-correct="false" data-explain="颜色与成交量无关；量能是下面独立的柱子。"><span class="letter">D</span><span>能，绿色代表成交量放大</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+  </section>
+
   <div class="summary-grid">
     <div class="summary-card"><h5>股票 = 生意的一小块</h5><p>回报只有两个正经来源：分红拿现金，留存利润做大蛋糕。</p></div>
     <div class="summary-card"><h5>三张报表各答一问</h5><p>赚没赚（利润表）、家底如何（资产负债表）、钱到账没（现金流量表）——对起来看才可信。</p></div>
     <div class="summary-card"><h5>增长要看含金量</h5><p>应收增速远超收入、经营现金流持续低于净利润，是两条最经典的红灯。</p></div>
     <div class="summary-card"><h5>股价 = 盈利 × 情绪</h5><p>盈利是地基，情绪是风。先分清自己赚的是哪部分钱。</p></div>
+    <div class="summary-card"><h5>K 线是记录，不是预言</h5><p>四个价格画成一根蜡烛：实体看多空谁赢，影线看到过的价格。颜色约定中外相反，永远比收盘与开盘。</p></div>
   </div>
-</section>
 
 <section class="chapter-end">
-  <div class="end-note"><b>读完啦？</b>本章你学会了从「生意」的角度看股票：分蛋糕、三问、三张报表、拆穿水分、理解情绪定价。下一章我们去看金融世界的另一半——债券与利率，那把「地心引力」的尺子。</div>
+  <div class="end-note"><b>读完啦？</b>本章你学会了从「生意」的角度看股票：分蛋糕、三问、三张报表、拆穿水分、理解情绪定价，还学会了怎么看懂一根 K 线。下一章我们去看金融世界的另一半——债券与利率，那把「地心引力」的尺子。</div>
   <button class="btn primary" data-complete="7" data-next="ch08.html">标记本章完成 ✓</button>
 </section>
 <div class="pn-nav">
@@ -307,6 +436,7 @@
     <a href="#sec-4"><i>04</i>收入 vs 应收：水分</a>
     <a href="#sec-5"><i>05</i>财务体检线索情景</a>
     <a href="#sec-6"><i>06</i>股价 = 盈利 × 情绪</a>
+    <a href="#sec-7"><i>07</i>看懂 K 线</a>
   </nav></div>
   <div class="toc-panel"><h4>学习进度</h4><div class="pbar"><i data-progressbar></i></div><p class="ptext">已完成 <b data-progress></b> 章 / 共 12 章</p></div>
   <div class="toc-panel"><h4>课程导航</h4><nav class="toc-nav">
@@ -341,6 +471,59 @@
   };
   window.APP.onVar(name => { if (name === 'rev' || name === 'rec') paint(); });
   paint();
+})();
+</script>
+<script>
+/* 页面自定义：K 线解剖台（四个滑块 → 实时重画蜡烛） */
+(() => {
+  'use strict';
+  const svg = document.getElementById('candleSvg');
+  if (!svg) return;
+  const W = 300, H = 300, TOP = 40, BOT = 262, CX = 110, BW = 54, AX = 40, PMAX = 130;
+  const Y = p => BOT - (Math.max(0, Math.min(PMAX, p)) / PMAX) * (BOT - TOP);
+  const kindEl = document.getElementById('candleKind');
+  const draw = () => {
+    const v = window.VARS || {};
+    const o = (v.cOpen ?? 40), c = (v.cClose ?? 70), u = (v.cUp ?? 8), d = (v.cDown ?? 6);
+    const hi = Math.min(PMAX, Math.max(o, c) + u), lo = Math.max(0, Math.min(o, c) - d);
+    const rise = c > o, flat = c === o;
+    const col = rise ? 'var(--coral)' : flat ? 'var(--muted)' : 'var(--mint)';
+    const yO = Y(o), yC = Y(c), yH = Y(hi), yL = Y(lo);
+    const bt = Math.min(yO, yC), bh = Math.max(3, Math.abs(yO - yC));
+    let g = '';
+    g += '<line x1="' + AX + '" y1="' + TOP + '" x2="' + AX + '" y2="' + BOT + '" stroke="var(--line-strong)" stroke-width="1.5"/>';
+    g += '<line x1="' + CX + '" y1="' + yH + '" x2="' + CX + '" y2="' + yL + '" stroke="' + col + '" stroke-width="3" stroke-linecap="round"/>';
+    g += '<rect x="' + (CX - BW / 2) + '" y="' + bt + '" width="' + BW + '" height="' + bh + '" rx="3" fill="' + col + '" opacity=".9"/>';
+    /* 标签自动避让：按价格排序后强制最小间距，避免相邻价格贴在一起 */
+    const items = [
+      { py: yH, txt: '最高 ' + hi.toFixed(0) },
+      { py: yC, txt: '收盘 ' + c.toFixed(0) },
+      { py: yO, txt: '开盘 ' + o.toFixed(0) },
+      { py: yL, txt: '最低 ' + lo.toFixed(0) }
+    ].sort((a, b) => a.py - b.py);
+    const GAP = 13;
+    items.forEach((it, i) => { it.ly = (i === 0) ? it.py : Math.max(it.py, items[i - 1].ly + GAP); });
+    const over = items[items.length - 1].ly - (BOT + 6);
+    if (over > 0) items.forEach(it => { it.ly -= over; });
+    if (items[0].ly < TOP - 10) { const up = (TOP - 10) - items[0].ly; items.forEach(it => { it.ly += up; }); }
+    const x0 = CX + BW / 2 + 2, x1 = CX + BW / 2 + 12, x2 = CX + BW / 2 + 26;
+    items.forEach(it => {
+      g += '<line x1="' + x0 + '" y1="' + it.py + '" x2="' + x1 + '" y2="' + it.py + '" stroke="var(--line)" stroke-dasharray="3 3"/>';
+      g += '<line x1="' + x1 + '" y1="' + it.py + '" x2="' + x2 + '" y2="' + it.ly + '" stroke="var(--line)" stroke-dasharray="3 3"/>';
+      g += '<text x="' + (x2 + 4) + '" y="' + (it.ly + 4) + '" fill="var(--ink-soft)" font-size="10.5">' + it.txt + '</text>';
+    });
+    svg.innerHTML = g;
+    if (kindEl) {
+      kindEl.innerHTML = rise
+        ? '收盘 <b>' + c + '</b> 高于开盘 <b>' + o + '</b> → <b style="color:var(--coral)">阳线</b>（中国 / 日韩画红；欧美画绿）'
+        : flat
+          ? '收盘等于开盘 → <b style="color:var(--ink-soft)">十字 · 多空僵持</b>，实体只剩一条线'
+          : '收盘 <b>' + c + '</b> 低于开盘 <b>' + o + '</b> → <b style="color:var(--mint)">阴线</b>（中国 / 日韩画绿；欧美画红）';
+    }
+  };
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  window.APP.onVar(() => draw());
+  draw();
 })();
 </script>
 </body></html>

@@ -150,19 +150,54 @@
 
   <figure class="figure">
     <span class="fig-badge">图解 · 折溢价温度计</span>
-    <svg viewBox="0 0 620 240" role="img" aria-label="折溢价温度计：溢价与折价区间">
-      <rect x="270" y="30" width="80" height="180" rx="14" fill="rgba(160,180,255,.08)" stroke="var(--line-strong)"/>
-      <line x1="310" y1="120" x2="310" y2="210" stroke="var(--ink-soft)" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="310" cy="212" r="14" fill="var(--ink-soft)"/>
-      <g class="fadein-el"><rect x="284" y="52" width="52" height="34" rx="8" fill="var(--coral)" opacity=".85"/><text x="310" y="45" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">溢价区</text><text x="310" y="74" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">+2%</text></g>
-      <g class="fadein-el f2"><rect x="284" y="150" width="52" height="34" rx="8" fill="var(--mint)" opacity=".8"/><text x="310" y="208" fill="var(--mint)" font-size="12" font-weight="700" text-anchor="middle">折价区</text><text x="310" y="172" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">−2%</text></g>
+    <svg viewBox="0 0 620 300" role="img" aria-label="折溢价温度计：市价高于净值为溢价，低于净值为折价，中间零点为净值">
+      <defs><clipPath id="tubeClip"><rect x="150" y="44" width="32" height="196" rx="16"/></clipPath></defs>
+
+      <!-- 管身：上半溢价温区（珊瑚）、下半折价温区（薄荷） -->
+      <g clip-path="url(#tubeClip)" class="fadein-el">
+        <rect x="150" y="44" width="32" height="98" fill="rgba(255,107,129,.18)"/>
+        <rect x="150" y="142" width="32" height="98" fill="rgba(45,214,168,.18)"/>
+      </g>
+      <rect x="150" y="44" width="32" height="196" rx="16" fill="none" stroke="var(--line-strong)" stroke-width="2"/>
+
+      <!-- 零点参考线 = 净值 -->
+      <line x1="150" y1="142" x2="182" y2="142" stroke="rgba(233,237,251,.5)" stroke-width="1.5" stroke-dasharray="3 4"/>
+
+      <!-- 液柱：自球泡向上生长，顶端=当前读数（+1.3%） -->
+      <rect class="growbar" x="158" y="89" width="16" height="175" rx="8" fill="var(--ink-soft)" opacity=".92" style="animation-delay:.15s"/>
+      <circle cx="166" cy="256" r="26" fill="var(--ink-soft)" opacity=".92" class="fadein-el"/>
+
+      <!-- 当前读数标记 -->
+      <g class="fadein-el f2">
+        <circle cx="184" cy="89" r="4.5" fill="var(--coral)"/>
+        <circle class="pulse-ring" cx="184" cy="89" r="4.5" fill="none" stroke="var(--coral)" stroke-width="1.5"/>
+        <text x="196" y="93" fill="var(--coral)" font-size="11.5" font-weight="700">当前 +1.3%</text>
+      </g>
+
+      <!-- 刻度：+2% / +1% / 0 / −1% / −2% -->
+      <g class="fadein-el f3" font-size="11" fill="var(--muted)" text-anchor="end">
+        <line x1="142" y1="60" x2="150" y2="60" stroke="var(--line-strong)"/><text x="136" y="64">+2%</text>
+        <line x1="146" y1="101" x2="150" y2="101" stroke="var(--line-strong)"/><text x="136" y="105">+1%</text>
+        <line x1="142" y1="142" x2="150" y2="142" stroke="var(--ink-soft)"/><text x="136" y="146" fill="var(--ink-soft)" font-weight="700">0</text>
+        <line x1="146" y1="183" x2="150" y2="183" stroke="var(--line-strong)"/><text x="136" y="187">−1%</text>
+        <line x1="142" y1="224" x2="150" y2="224" stroke="var(--line-strong)"/><text x="136" y="228">−2%</text>
+      </g>
+
+      <!-- 右侧三行：与温区一一对应 -->
+      <g class="fadein-el f2">
+        <rect x="300" y="68" width="12" height="12" rx="3" fill="var(--coral)" opacity=".9"/>
+        <text x="320" y="79" fill="var(--coral)" font-size="13" font-weight="800">溢价｜市价 &gt; 净值</text>
+        <text x="320" y="103" fill="var(--muted)" font-size="12">等于加价买同样的货，开局就背着逆风</text>
+      </g>
       <g class="fadein-el f3">
-        <text x="430" y="66" fill="var(--ink-soft)" font-size="12.5" font-weight="700">市价 &gt; 净值 = 溢价</text>
-        <text x="430" y="86" fill="var(--muted)" font-size="11.5">等于加价买同样的货</text>
-        <text x="430" y="116" fill="var(--ink-soft)" font-size="12.5" font-weight="700">市价 &lt; 净值 = 折价</text>
-        <text x="430" y="136" fill="var(--muted)" font-size="11.5">等于打折捡货（可能有因）</text>
-        <text x="430" y="166" fill="var(--ink-soft)" font-size="12" font-weight="700">底层休市、跨时区或情绪剧烈时</text>
-        <text x="430" y="186" fill="var(--muted)" font-size="11.5">折溢价差异会明显变大</text>
+        <rect x="300" y="150" width="12" height="12" rx="3" fill="var(--mint)" opacity=".9"/>
+        <text x="320" y="161" fill="var(--mint)" font-size="13" font-weight="800">折价｜市价 &lt; 净值</text>
+        <text x="320" y="185" fill="var(--muted)" font-size="12">等于打折捡货，但要先弄清折价的原因</text>
+      </g>
+      <g class="fadein-el f4">
+        <rect x="300" y="232" width="12" height="12" rx="3" fill="var(--amber)" opacity=".9"/>
+        <text x="320" y="243" fill="var(--amber)" font-size="13" font-weight="800">温差会变大｜什么时候</text>
+        <text x="320" y="267" fill="var(--muted)" font-size="12">底层休市 · 跨时区 · 情绪剧烈时</text>
       </g>
     </svg>
     <figcaption>买入前看一眼 IOPV（参考净值）：<b>溢价 3% 买入，开局就背着 3% 的逆风</b>。</figcaption>
