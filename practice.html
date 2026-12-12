@@ -1,0 +1,193 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>互动练习场 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="mint">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a class="active" href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg><b><i>已完成</i><span data-ring-text>0%</span></b></div>
+  </div>
+</div></header>
+<main>
+<section class="chapter-hero"><div class="wrap">
+  <div class="breadcrumbs"><a href="index.html">首页</a> / 练习场</div>
+  <span class="eyebrow">PRACTICE LAB · 综合演练</span>
+  <h1>学完了？<span class="gradtext">来这里动手检验。</span></h1>
+  <p class="lead">综合题组 + 情景实验室 + 防诈侦探 + 买前清单。这里犯错不要紧——现在弄懂，比用真金白银弄懂便宜得多。</p>
+  <div class="goal-box"><b>练习场地图</b>
+    <ul><li>答完综合题组，看看得分板</li><li>三个市场情景：你的第一反应是什么？</li><li>四张“机会”卡片：哪张是红旗？</li><li>买前检查清单，勾完再决定</li></ul>
+  </div>
+  <span class="blob b1"></span><span class="blob b2"></span>
+</div></section>
+
+<!-- ============ 综合题组 ============ -->
+<section class="section wrap">
+  <div class="section-head" data-reveal>
+    <div><div class="kicker">QUIZ ARENA</div><h2>综合题组 · 六题混搭</h2></div>
+    <p>题目来自全部 12 章。答对得分，答错也会马上讲为什么。<span class="small">当前得分：<b data-quiz-score>0 / 0</b></span></p>
+  </div>
+  <div class="grid2">
+    <div class="quiz" data-quiz="p-arena-1" data-reveal><span class="q-tag">第 2 章 · 回报</span>
+      <h4>名义回报 6%、通胀 4%，实际购买力大约变化多少？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="简单相减是近似，但精确公式是 (1+6%)/(1+4%)−1。"><span class="letter">A</span><span>约 2%，直接相减就行</span></button>
+        <button class="qopt" data-correct="true" data-explain="1.06/1.04−1≈1.92%。通胀较高时简单相减的误差会变大。"><span class="letter">B</span><span>约 1.9%，要用除法算</span></button>
+        <button class="qopt" data-correct="false" data-explain="实际回报不可能凭空高于名义回报（通胀为正时）。"><span class="letter">C</span><span>约 10%，两者相乘</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+    <div class="quiz" data-quiz="p-arena-2" data-reveal><span class="q-tag">第 3 章 · 风险</span>
+      <h4>账户从 ¥100,000 跌到 ¥60,000，回到原点需要上涨多少？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="涨 40% 只是 60,000×1.4=84,000，还没回本——基数已经变小了。"><span class="letter">A</span><span>40%，跌多少涨多少</span></button>
+        <button class="qopt" data-correct="false" data-explain="66.7% 更接近但还不够：60,000×1.667≈100,020 差一点，但正确算法是 100/60−1。"><span class="letter">B</span><span>约 60%</span></button>
+        <button class="qopt" data-correct="true" data-explain="100/60−1≈66.7%。跌幅越深，回本涨幅的基数越小，所需涨幅就越大。"><span class="letter">C</span><span>约 66.7%</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+    <div class="quiz" data-quiz="p-arena-3" data-reveal><span class="q-tag">第 5 章 · 配置</span>
+      <h4>同时持有 8 只前十大持仓高度重叠的科技主题基金，算充分分散吗？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="true" data-explain="分散看的是底层风险来源的数量，不是基金只数。持仓重叠时，8 只 ≈ 1 只放大版。"><span class="letter">A</span><span>不算，要看穿透后的真实持仓</span></button>
+        <button class="qopt" data-correct="false" data-explain="只数多 ≠ 风险来源多。同一行业、同一批公司会一起下跌。"><span class="letter">B</span><span>算，8 只基金足够多了</span></button>
+        <button class="qopt" data-correct="false" data-explain="主题基金再热门也不改变其集中风险的本质。"><span class="letter">C</span><span>算，主题基金很热门就安全</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+    <div class="quiz" data-quiz="p-arena-4" data-reveal><span class="q-tag">第 8 章 · 债券</span>
+      <h4>市场利率上升时，一张持有中的旧固定票息债券价格通常怎样？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="true" data-explain="旧债的固定票息相对新债变便宜了，要降到能提供相近收益率才有吸引力。"><span class="letter">A</span><span>倾向下跌</span></button>
+        <button class="qopt" data-correct="false" data-explain="利率上升时，固定现金流的现值反而更低。"><span class="letter">B</span><span>倾向上涨</span></button>
+        <button class="qopt" data-correct="false" data-explain="票息不变不等于价格不变——价格随时随市场收益率重新定价。"><span class="letter">C</span><span>不变，票息是固定的</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+    <div class="quiz" data-quiz="p-arena-5" data-reveal><span class="q-tag">第 10 章 · 估值</span>
+      <h4>一家好公司，股价就一定值得任何价格买入吗？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="再好的生意，买贵了也要用未来的低回报来消化高价格。"><span class="letter">A</span><span>是，好公司早晚涨回来</span></button>
+        <button class="qopt" data-correct="true" data-explain="回报 = 企业质量 × 价格。价格已经计入过高的预期时，业绩不错也可能亏钱。"><span class="letter">B</span><span>不一定，价格与预期同样重要</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+    <div class="quiz" data-quiz="p-arena-6" data-reveal><span class="q-tag">第 12 章 · 安全</span>
+      <h4>“客服”说账户异常，先转 5,000 元“保证金”即可解冻提现。第一步做什么？</h4>
+      <div class="qopts">
+        <button class="qopt" data-correct="false" data-explain="按对方提供的电话/链接核实 = 把核实权交还给骗子。必须独立找官方渠道。"><span class="letter">A</span><span>先按对方给的电话核实再转</span></button>
+        <button class="qopt" data-correct="true" data-explain="停止转账、独立查找官方联系方式、联系银行/支付机构并保存证据。这是典型诈骗剧本。"><span class="letter">B</span><span>停止转账，独立查官方渠道</span></button>
+        <button class="qopt" data-correct="false" data-explain="“先交钱才能拿回更多钱”的剧本中，转了第一笔只会被要求转更多。"><span class="letter">C</span><span>金额不大，转了再说</span></button>
+      </div><div class="qfeedback"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 情景实验室 ============ -->
+<section class="section wrap">
+  <div class="section-head" data-reveal>
+    <div><div class="kicker">SCENARIO LAB</div><h2>情景实验室 · 第一反应该是什么？</h2></div>
+    <p>没有标准买卖指令，但有标准的检查顺序。选完看反馈，再想想自己还缺什么信息。</p>
+  </div>
+  <div class="grid3">
+    <div class="scenario" data-scenario-group data-reveal>
+      <div class="sc-title">📉 组合三个月跌了 20%</div>
+      <p class="sc-desc">打开账户，数字刺眼。你的第一动作是——</p>
+      <div class="sc-opts">
+        <button class="sc-opt" data-feedback="全部清仓把浮亏变实亏，而且没查原因。先核对：这笔钱何时要用？下跌是市场整体还是个别资产？原计划是什么？">A · 全部卖掉，眼不见心不烦</button>
+        <button class="sc-opt" data-feedback="✓ 这是最完整的起点：资金用途、期限、下跌原因、书面计划。核对后无论加仓、持有还是调整，都是基于计划的决定。">B · 先核对目标、期限、原因与计划</button>
+        <button class="sc-opt" data-feedback="跌了不必然涨回来，借钱加仓会把「市场风险」升级为「无法翻身的风险」。杠杆放大的不是收益，是全部不确定性。">C · 借钱加仓，跌了必反弹</button>
+      </div>
+      <div class="sc-result" data-scenario-result>选一个选项看反馈。</div>
+    </div>
+    <div class="scenario" data-scenario-group data-reveal>
+      <div class="sc-title">🚀 热门资产连涨三周</div>
+      <p class="sc-desc">朋友圈天天晒收益，你怕错过（FOMO）。此时——</p>
+      <div class="sc-opts">
+        <button class="sc-opt" data-feedback="短期涨幅不是买入理由，更不是说明书。连它是什么、怎么亏钱都没搞清就入场，赚了也是运气，亏了是必然。">A · 感觉要错过大事，立刻追进去</button>
+        <button class="sc-opt" data-feedback="✓ 暂停正是护栏。核对：资产本质、风险来源、与目标期限是否匹配、自己能承受多大回撤。想清楚再动。">B · 先暂停，核对资产本质与自己的计划</button>
+        <button class="sc-opt" data-feedback="押上全部身家等于把决策权交给情绪。无论这个资产本身如何，「全部 + 杠杆」的组合都超出了任何合理计划。">C · 押上积蓄加杠杆，一把梭</button>
+      </div>
+      <div class="sc-result" data-scenario-result>选一个选项看反馈。</div>
+    </div>
+    <div class="scenario" data-scenario-group data-reveal>
+      <div class="sc-title">📉 持有的基金连跌两年</div>
+      <p class="sc-desc">当初的逻辑还在吗？你想做点什么——</p>
+      <div class="sc-opts">
+        <button class="sc-opt" data-feedback="也许正确也许错误，取决于原因：是逻辑被破坏（该走）还是市场情绪（未必）。不查原因的持有和不清仓一样是逃避。">A · 死扛到底，基金总会回来</button>
+        <button class="sc-opt" data-feedback="✓ 正确的复盘姿势：当初买入理由是否仍然成立？费用、经理、风格是否变化？理由消失就换，理由还在就拿住。">B · 重查买入理由与基金基本面是否变化</button>
+        <button class="sc-opt" data-feedback="跌了就换、追涨也换，来回摩擦成本极高，最后大概率是「高位进低位出」的循环。换仓要基于理由，不是价格。">C · 换成最近涨得最猛的那只</button>
+      </div>
+      <div class="sc-result" data-scenario-result>选一个选项看反馈。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 产品侦探 ============ -->
+<section class="section wrap">
+  <div class="section-head" data-reveal>
+    <div><div class="kicker">SCAM DETECTIVE</div><h2>产品侦探 · 翻牌找红旗</h2></div>
+    <p>四张“投资机会”卡片，点击翻面看真相。红旗越多，越要远离。</p>
+  </div>
+  <div class="grid4">
+    <div class="flip" data-flip data-reveal><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">⏰</span><h3>限时名额</h3><p>“今天不打款，明早名额就没了”</p><span class="hintflip">点击翻面 · 后台回复</span></div>
+      <div class="flip-face flip-back"><b>🚩 红旗</b><p>制造紧迫感是诈骗的第一话术。真投资不会因为你多想三天就消失。凡催促立即转账的，直接终止。</p></div>
+    </div></div>
+    <div class="flip" data-flip data-reveal><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">🏦</span><h3>保本高收益</h3><p>“保本保息，月化 8%”</p><span class="hintflip">点击翻面 · 后台回复</span></div>
+      <div class="flip-face flip-back"><b>🚩 红旗</b><p>保本和高收益天然矛盾。正规机构不许承诺保本保息，月化 8% 年化超过 150%——巴菲特也做不到。</p></div>
+    </div></div>
+    <div class="flip" data-flip data-reveal><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">👥</span><h3>晒单群</h3><p>“群里人人都在赚，还有老师带单”</p><span class="hintflip">点击翻面 · 后台回复</span></div>
+      <div class="flip-face flip-back"><b>🚩 红旗</b><p>截图可伪造、群托可雇佣、“老师”可能正是操盘方。收益截图证明不了任何事，独立核验才是证据。</p></div>
+    </div></div>
+    <div class="flip" data-flip data-reveal><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">🔓</span><h3>解冻费</h3><p>“先交 5,000 保证金，账户就能提现”</p><span class="hintflip">点击翻面 · 后台回复</span></div>
+      <div class="flip-face flip-back"><b>🚩 红旗</b><p>经典提现诈骗。停止转账，保存聊天与转账记录，独立查找官方渠道举报求助。转了第一笔只会被要求第二笔。</p></div>
+    </div></div>
+  </div>
+  <div class="callout info" data-reveal><b>侦探总结</b>：真正的尽调五问——底层资产是什么？谁承担法律义务？牌照和发行文件如何独立验证？费用与退出条件是什么？最坏情况能亏多少？答不上任何一问，就不要转账。</div>
+</section>
+
+<!-- ============ 买前清单 ============ -->
+<section class="section wrap">
+  <div class="section-head" data-reveal>
+    <div><div class="kicker">PRE-MONEY CHECKLIST</div><h2>买前检查清单</h2></div>
+    <p>勾选状态保存在本机。没勾满不是失败，是提醒：去补课，或者再等等。</p>
+  </div>
+  <div class="checklist" data-reveal>
+    <label class="check-item"><input type="checkbox" data-check="p-goal"><span>我能说清这笔钱的目标和用钱时间（第 1 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-emg"><span>应急资金已备好，这笔钱亏一半不影响生活（第 1、3 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-ret"><span>我算过扣掉通胀和费用后的实际回报（第 2 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-asset"><span>我能解释它如何赚钱、如何亏钱（第 4 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-alloc"><span>它和我的其他持仓是否重叠，比例是否合计划（第 5 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-stmt"><span>个股/基金：我读过报表或产品文件（第 7、9 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-val"><span>我知道现价计入了什么预期（第 10 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-calm"><span>决定不是在情绪激动时做的，我给了自己冷静期（第 11 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-cost"><span>我列出了全部显性和隐性成本（第 12 章）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="p-scam"><span>信息来源经过独立官方渠道核验（第 12 章）</span></label>
+  </div>
+</section>
+
+<!-- ============ 回到课程 ============ -->
+<section class="section wrap">
+  <div class="chapter-end" data-reveal>
+    <div><div class="kicker">KEEP LEARNING</div><h3 style="font:600 22px var(--serif)">哪道题卡住了？回到对应章节补课。</h3>
+    <p class="end-note">练习的意义是暴露知识缺口，而不是刷分。答错的题目背后的章节，值得再读一遍。</p></div>
+    <div class="pn-nav">
+      <a class="pn-card" href="ch01.html"><small>RESTART</small><b>回到第 1 章</b></a>
+      <a class="pn-card" href="index.html"><small>COURSE MAP</small><b>课程地图</b></a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本页情景均为虚构教学案例，不构成投资建议、适合性测评或买卖指引，不承诺收益。疑似受骗时：停止转账、保存证据、联系银行/支付机构并按所在地官方渠道求助。</div>
+</main>
+<footer class="footer"><div class="wrap frow">
+  <span class="fbrand"><span class="brandmark" style="width:30px;height:30px;font-size:14px;border-radius:9px">慢</span>慢慢投资 v2 · 练习场</span>
+  <span>答题与勾选记录保存在本机浏览器</span>
+  <a href="index.html">回课程地图 →</a>
+</div></footer>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

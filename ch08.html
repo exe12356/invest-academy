@@ -1,0 +1,337 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 8 章｜债券与利率 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="cyan" data-chapter="8">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44">
+      <circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg>
+      <b data-ring-text>0%</b></div>
+  </div>
+</div></header>
+<main>
+<section class="chapter-hero"><div class="wrap">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="cnum-big" aria-hidden="true">08</div>
+  <nav class="breadcrumbs"><a href="index.html">首页</a><span>/</span><span>第 8 章 · 债券与利率</span></nav>
+  <span class="eyebrow">CHAPTER 08 · 债券与利率</span>
+  <h1>债券，是一张<span class="gradtext">会呼吸的借条</span></h1>
+  <p class="lead">利率是整个金融世界的地心引力。看懂一张借条的四个词、跷跷板的两头，你就看懂了大半个市场的呼吸节奏。</p>
+  <div class="goal-box"><b>🎯 本章你将学会</b><ul>
+    <li>用「借条」理解债券的本质与现金流</li>
+    <li>分清面值、票息、价格、到期收益率四个词</li>
+    <li>理解「利率 ↑ 价格 ↓」的跷跷板，并对久期建立直觉</li>
+    <li>看懂信用评级阶梯，理性面对违约与价格波动</li>
+  </ul></div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ================= 1 借条类比 ================= -->
+<section class="chapter-section" id="sec-1">
+  <h2>从一张借条说起</h2>
+  <p>债券的内核朴素得像小学门口的借条：<b>政府或公司向你借钱，写明借多少（面值）、每年付多少利息（票息）、什么时候还（到期日）</b>。差别只有两个：一是借款人换成了国家或大公司，信用更有据可查；二是这张借条可以转手卖给别人——转让价格天天变，这个「二手借条市场」，就是债券市场。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 1</span>
+    <svg viewBox="0 0 640 280" role="img" aria-label="债券现金流示意图">
+      <defs><marker id="arw8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="var(--cyan)"/></marker></defs>
+      <circle cx="110" cy="120" r="22" fill="var(--cyan)" opacity=".85"/>
+      <rect x="85" y="150" width="50" height="66" rx="20" fill="var(--cyan)" opacity=".55"/>
+      <text x="110" y="242" fill="var(--ink-soft)" font-size="13" font-weight="700" text-anchor="middle">你（债主）</text>
+      <rect x="468" y="102" width="112" height="114" rx="10" fill="var(--card-solid)" stroke="var(--line-strong)"/>
+      <rect x="482" y="118" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <rect x="514" y="118" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <rect x="546" y="118" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <rect x="482" y="150" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <rect x="514" y="150" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <rect x="546" y="150" width="20" height="20" rx="4" fill="rgba(160,180,255,.25)"/>
+      <text x="524" y="238" fill="var(--ink-soft)" font-size="13" font-weight="700" text-anchor="middle">发行人（政府 / 公司）</text>
+      <g class="bob"><rect x="272" y="88" width="100" height="70" rx="9" fill="var(--card-solid)" stroke="var(--amber)"/>
+        <line x1="284" y1="106" x2="360" y2="106" stroke="rgba(160,180,255,.35)" stroke-width="3"/>
+        <line x1="284" y1="124" x2="360" y2="124" stroke="rgba(160,180,255,.35)" stroke-width="3"/>
+        <line x1="284" y1="142" x2="336" y2="142" stroke="rgba(160,180,255,.35)" stroke-width="3"/>
+        <text x="322" y="176" fill="var(--amber)" font-size="13" font-weight="800" text-anchor="middle">借条 = 债券</text></g>
+      <path class="dashflow" d="M150 112 C 200 96 228 96 264 104" fill="none" stroke="var(--cyan)" stroke-width="2.5" marker-end="url(#arw8)"/>
+      <text x="208" y="84" fill="var(--cyan)" font-size="12" font-weight="700" text-anchor="middle">借出面值 100 元</text>
+      <path class="dashflow" d="M462 190 C 380 226 250 226 156 192" fill="none" stroke="var(--mint)" stroke-width="2.5" marker-end="url(#arw8)"/>
+      <text x="310" y="252" fill="var(--mint)" font-size="12" font-weight="700" text-anchor="middle">每年票息 4 元 · 到期还本 100 元</text>
+    </svg>
+    <figcaption><b>债券的现金流</b>：出借 → 按期收息 → 到期收回本金。三个时点、三个金额，写在发行文件里，白纸黑字。</figcaption>
+  </div>
+
+  <div class="block analogy"><span class="block-tag">类比</span>
+    <p>二手借条市场：你 100 元买了一张年息 5% 的借条。邻居突然急用钱，95 元把一张一模一样的卖给你。你花 95 元拿到一张到期还 100 元、每年付 5 元的纸——实际年收益比 5% 更高（下一节算给你看）。<b>利率环境一变，二手借条的价格就跟着变</b>：这就是债券价格的日常波动，不是违约，只是供求。</p>
+  </div>
+</section>
+
+<!-- ================= 2 四概念翻卡 ================= -->
+<section class="chapter-section" id="sec-2">
+  <h2>四个词，翻一遍就懂</h2>
+  <p>债券世界的所有讨论都绕不开这四个词。点卡片翻面，每个词都配了一个具体数字。</p>
+  <div class="grid2" data-reveal>
+    <div class="flip" data-flip><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">🏦</span><b>面值</b><span class="hintflip">点我翻面</span></div>
+      <div class="flip-face flip-back"><b>面值（Par）</b>：到期时发行人还你的本金，通常一张 100 元。它像借条上的「借款金额」——几乎不变，变的是市价。</div>
+    </div></div>
+    <div class="flip" data-flip><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">💊</span><b>票息</b><span class="hintflip">点我翻面</span></div>
+      <div class="flip-face flip-back"><b>票息（Coupon）</b>：每年按面值付的利息。面值 100、票面利率 4% → 每年收 4 元，<b>只跟票面约定走</b>，不管你几块钱买的。</div>
+    </div></div>
+    <div class="flip" data-flip><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">💹</span><b>价格</b><span class="hintflip">点我翻面</span></div>
+      <div class="flip-face flip-back"><b>价格（Price）</b>：二手市场此刻肯出多少钱买这张借条。利率上行时通常跌破 100（折价），利率下行时可能高于 100（溢价）。</div>
+    </div></div>
+    <div class="flip" data-flip><div class="flip-inner">
+      <div class="flip-face flip-front"><span class="icon">🎯</span><b>到期收益率</b><span class="hintflip">点我翻面</span></div>
+      <div class="flip-face flip-back"><b>到期收益率（YTM）</b>：按现价买入并持有到期的年化回报，已把「买入价与面值的差」摊进每年。它是比较债券贵贱的统一标尺。</div>
+    </div></div>
+  </div>
+
+  <div class="block example"><span class="block-tag">算给你看</span>
+    <p>一张面值 100、票息 4%、还剩 1 年到期的债券，市价 95 元。持有一年你会拿到：票息 4 元 + 到期还本 100 元，合计 104 元。收益率 =（104 − 95）÷ 95 ≈ <b>9.5%</b>。为什么这么高？因为市价跌到 95，说明市场利率已经升到比 4% 高得多的位置——便宜的债券和便宜的股票一样，往往是「收益率被抬高了」。</p>
+  </div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「债券 = 保本稳赚」。两处会破：一是<b>价格风险</b>——持有期间利率上升，二手价格下跌，中途卖出会亏；二是<b>信用风险</b>——发行人还不出钱，本息一起悬。只有「持有到期 + 发行人不违约」同时成立，票面数字才会兑现。</p>
+  </div>
+</section>
+
+<!-- ================= 3 利率跷跷板 ================= -->
+<section class="chapter-section" id="sec-3">
+  <h2>利率跷跷板：一头起来，另一头就下去</h2>
+  <p>新发的借条永远按当下的市场利率定票息。市场利率升到 6%，你手上那张票息 4% 的旧借条立刻不香了——想转手，就只能降价卖到买家觉得「不亏」的价位。<b>市场利率与债券价格，坐在跷跷板的两端</b>：一头被压下去，另一头必然翘起来。</p>
+
+  <div class="widget"><div class="widget-head"><span class="w-ico">⚖️</span>
+    <div><h4>利率跷跷板互动台</h4><p>拖动「市场利率」滑块，看债券价格这一头怎么翘</p></div></div>
+    <p class="hint">示例债券：面值 100 元、票息 4%、剩余期限约 5 年、久期约 4.5（教学简化近似）。拖动滑块，跷跷板与价格实时联动。（教学演示，不构成建议。）</p>
+    <div class="slider-row"><div class="slider-label"><span>市场利率</span><output data-bind="rate" data-fmt="pct1">4.0%</output></div>
+      <input type="range" data-var="rate" min="0.5" max="8" step="0.1" value="4" aria-label="市场利率"></div>
+    <div class="figure" style="margin:10px 0"><span class="fig-badge">图 2 · 互动</span>
+      <svg id="seeSvg" viewBox="0 0 640 300" role="img" aria-label="利率跷跷板">
+        <ellipse cx="320" cy="252" rx="240" ry="14" fill="rgba(160,180,255,.08)"/>
+        <g id="seePlank" transform="rotate(0 320 150)">
+          <rect x="130" y="142" width="380" height="14" rx="7" fill="var(--cyan)" opacity=".9"/>
+          <line class="dashflow" x1="140" y1="149" x2="500" y2="149" stroke="rgba(11,16,32,.4)" stroke-width="2"/>
+          <circle id="seePriceC" cx="152" cy="200" r="14" fill="var(--mint)"/>
+          <text id="seePriceTxt" x="152" y="205" fill="#0b1020" font-size="11" font-weight="800" text-anchor="middle">¥100</text>
+          <circle id="seeRateC" cx="488" cy="200" r="13.4" fill="var(--coral)"/>
+          <text id="seeRateTxt" x="488" y="205" fill="#0b1020" font-size="11" font-weight="800" text-anchor="middle">利率</text>
+        </g>
+        <path d="M296 214 L344 214 L320 152 Z" fill="var(--line-strong)"/>
+        <rect x="290" y="214" width="60" height="10" rx="4" fill="rgba(160,180,255,.25)"/>
+        <circle class="pulse-ring" cx="320" cy="152" r="7" fill="none" stroke="var(--cyan)" stroke-width="1.5"/>
+        <text x="152" y="240" fill="var(--mint)" font-size="12" font-weight="700" text-anchor="middle">债券价格（旧债）</text>
+        <text x="488" y="240" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">市场利率（新债）</text>
+        <text x="320" y="272" fill="var(--muted)" font-size="12" text-anchor="middle">利率这头越重（利率越高），价格那头越翘（价格越低）</text>
+      </svg>
+    </div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">示例债券的估计价格</span><span class="big" data-fx="100 * (1 - 4.5 * ({rate} - 4) / 100)" data-fmt="x">—</span></div>
+      <div class="kv"><span class="rlabel">每年票息（固定不变）</span><span class="big" style="background:none;-webkit-text-fill-color:var(--accent);color:var(--accent)">4 元</span></div>
+      <div class="kv"><span class="rlabel">价格怎么变</span><span id="seeDir" style="font:800 15px var(--sans);color:var(--ink-soft)">—</span></div>
+    </div>
+  </div>
+
+  <div class="block example"><span class="block-tag">算给你看</span>
+    <p>你的旧债票息 4%，市场利率升到 6% 后新债也票息 6%。买家会想：买你的旧债每年只收 4 元，凭什么？只有把价格压低，把差价补成收益，才有人接手。<b>新债利率 − 旧债票息 = 2 个百分点，这 2 个点要用价格折扣补齐</b>——这就是「利率 ↑ 价格 ↓」的全部逻辑，反过来降息时同样成立。</p>
+  </div>
+</section>
+
+<!-- ================= 4 久期 ================= -->
+<section class="chapter-section" id="sec-4">
+  <h2>久期：支点离现金流越远，晃得越狠</h2>
+  <p>同样是利率变动，有的债券纹丝不动，有的上蹿下跳，差别的名字叫<b>久期</b>。直觉上，久期 ≈ 这张借条「平均回款时间」：一次性到期还款，回款最远，久期最长；每年都有利息回来，久期就短一些。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 3</span>
+    <svg viewBox="0 0 640 260" role="img" aria-label="久期支点示意图">
+      <g transform="rotate(-6 320 190)">
+        <rect x="90" y="184" width="300" height="12" rx="6" fill="var(--cyan)" opacity=".85"/>
+        <circle cx="120" cy="222" r="13" fill="var(--mint)"/>
+      </g>
+      <path d="M298 236 L342 236 L320 200 Z" fill="var(--line-strong)"/>
+      <circle class="pulse-ring" cx="320" cy="200" r="6" fill="none" stroke="var(--cyan)" stroke-width="1.5"/>
+      <text x="320" y="196" fill="var(--cyan)" font-size="12" font-weight="700" text-anchor="middle">短久期 · 支点近</text>
+      <text x="320" y="258" fill="var(--muted)" font-size="11.5" text-anchor="middle">利息早早就回来 → 杠杆短 → 摆动小</text>
+      <g transform="rotate(11 500 190)">
+        <rect x="400" y="184" width="200" height="12" rx="6" fill="var(--coral)" opacity=".85"/>
+        <circle cx="584" cy="228" r="15" fill="var(--coral)"/>
+      </g>
+      <path d="M480 236 L522 236 L501 200 Z" fill="var(--line-strong)"/>
+      <circle class="pulse-ring" cx="501" cy="200" r="6" fill="none" stroke="var(--coral)" stroke-width="1.5"/>
+      <text x="501" y="196" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">长久期 · 支点远</text>
+      <text x="501" y="258" fill="var(--muted)" font-size="11.5" text-anchor="middle">钱要在远方放很多年 → 杠杆长 → 摆动大</text>
+    </svg>
+    <figcaption><b>支点直觉</b>：久期就是跷跷板的支点位置。支点离回款重心越远，同样的利率变化，价格摆动的幅度越大。</figcaption>
+  </div>
+
+  <div class="block deep"><span class="block-tag">进阶一步</span>
+    <p>久期的数字直觉：<b>久期 5 ≈ 利率变动 1 个百分点，价格约反向变动 5%</b>。利率 +1% → 价格约 −5%；利率 −1% → 价格约 +5%。长久期债券利率风险大，通常票息也更高作为补偿；想少晃，就选短久期。更精细还有「凸性」修正——先记住这条一次近似，已够用于日常判断。</p>
+  </div>
+
+  <div class="widget"><div class="widget-head"><span class="w-ico">🧮</span>
+    <div><h4>一年期债券定价小计算器</h4><p>剩余 1 年的债券，现在值多少钱？（真实公式的教学简化版）</p></div></div>
+    <p class="hint">一张面值 100 的借条还剩 1 年到期。到期你一共拿回「100 + 票息」，把它按市场利率折回今天，就是理论价格。（教学演示，不构成建议。）</p>
+    <div class="slider-row"><div class="slider-label"><span>票息（元 / 年）</span><output data-bind="coup2" data-fmt="num1">4.0</output></div>
+      <input type="range" data-var="coup2" min="0" max="8" step="0.5" value="4" aria-label="票息"></div>
+    <div class="slider-row"><div class="slider-label"><span>市场利率</span><output data-bind="mrate2" data-fmt="pct1">4.0%</output></div>
+      <input type="range" data-var="mrate2" min="0.5" max="10" step="0.5" value="4" aria-label="市场利率"></div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">理论价格（元）</span><span class="big" data-fx="(100 + {coup2}) / (1 + {mrate2} / 100)" data-fmt="x">—</span></div>
+      <div class="kv"><span class="rlabel">相对面值（正 = 溢价，负 = 折价）</span><span class="big" data-fx="(100 + {coup2}) / (1 + {mrate2} / 100) - 100" data-fmt="num1">—</span></div>
+      <div class="kv"><span class="rlabel">到期共拿回（元）</span><span class="big" data-fx="100 + {coup2}" data-fmt="num">—</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5 评级阶梯 ================= -->
+<section class="chapter-section" id="sec-5">
+  <h2>信用评级阶梯：谁更可能还钱</h2>
+  <p>同样是借条，借给谁差别巨大。评级机构给发行人打信用分，从最高的 AAA 一路排到违约的 D，构成一座「信用阶梯」：<b>阶梯越高，越可能还钱，利率（票息）通常越低；越往下，票息越高，收不回的风险也越大</b>。BB 级及以下常被叫作「高收益债」——它还有个更直白的旧名字：垃圾债。高出来的那几个点利息，就是市场向你收的「冒险费」。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 4</span>
+    <svg viewBox="0 0 640 300" role="img" aria-label="信用评级阶梯图">
+      <rect class="growbar" x="52" y="220" width="64" height="50" rx="6" fill="var(--mint)"/>
+      <rect class="growbar" x="122" y="196" width="64" height="74" rx="6" fill="var(--mint)" opacity=".85" style="animation-delay:.12s"/>
+      <rect class="growbar" x="192" y="172" width="64" height="98" rx="6" fill="var(--cyan)" style="animation-delay:.24s"/>
+      <rect class="growbar" x="262" y="148" width="64" height="122" rx="6" fill="var(--cyan)" opacity=".85" style="animation-delay:.36s"/>
+      <rect class="growbar" x="332" y="120" width="64" height="150" rx="6" fill="var(--amber)" style="animation-delay:.48s"/>
+      <rect class="growbar" x="402" y="92" width="64" height="178" rx="6" fill="var(--amber)" opacity=".8" style="animation-delay:.6s"/>
+      <rect class="growbar" x="472" y="64" width="64" height="206" rx="6" fill="var(--coral)" style="animation-delay:.72s"/>
+      <rect class="growbar" x="542" y="40" width="64" height="230" rx="6" fill="var(--coral)" opacity=".65" style="animation-delay:.84s"/>
+      <text x="84" y="248" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">AAA</text>
+      <text x="154" y="224" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">AA</text>
+      <text x="224" y="200" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">A</text>
+      <text x="294" y="176" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">BBB</text>
+      <text x="364" y="148" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">BB</text>
+      <text x="434" y="120" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">B</text>
+      <text x="504" y="92" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">CCC</text>
+      <text x="574" y="68" fill="#0b1020" font-size="12" font-weight="800" text-anchor="middle">D</text>
+      <text x="330" y="290" fill="var(--muted)" font-size="12" text-anchor="middle">违约风险与票息利率都从左到右升高（示意，非真实利差）</text>
+      <path class="drawline d2" d="M110 40 C 300 20 470 14 590 12" fill="none" stroke="var(--amber)" stroke-width="2" opacity=".7"/>
+      <text x="330" y="18" fill="var(--amber)" font-size="12" font-weight="700" text-anchor="middle">票息利率 ↑　违约风险 ↑</text>
+    </svg>
+    <figcaption><b>信用阶梯</b>：AAA 到 BBB 一般称为投资级，BB 及以下为高收益级。你多收的每一分利息，都在为多担的一分风险定价。</figcaption>
+  </div>
+
+  <div class="callout"><b>小提醒：</b>评级是「体检报告」，不是「担保书」。评级有滞后性——历史上多次出现危机爆发后才批量下调。把它当坐标用，别当保险用。</div>
+
+  <div class="quiz" data-quiz="ch8-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>关于信用评级，下面哪个理解是对的？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="AAA 只代表「当时」违约概率极低，不是永久豁免；历史上有 AAA 发行人事后违约的案例。"><span class="letter">A</span><span>评到 AAA 就永远不会违约</span></button>
+      <button class="qopt" data-correct="true" data-explain="评级是参考坐标不是担保，而且常常滞后于基本面变化——把它当地图，别当保险。"><span class="letter">B</span><span>评级是参考坐标，不是担保，而且可能滞后</span></button>
+      <button class="qopt" data-correct="false" data-explain="方向反了：评级越低，风险越高，票息才越高——市场用利息补偿风险。"><span class="letter">C</span><span>评级越高，票息通常越高</span></button>
+      <button class="qopt" data-correct="false" data-explain="任何买债券的人都该看评级与发行人资质，它是免费且最重要的风险标签之一。"><span class="letter">D</span><span>评级只对机构有用，个人投资者不用看</span></button>
+    </div>
+    <div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ================= 6 违约与价格波动情景 ================= -->
+<section class="chapter-section" id="sec-6">
+  <h2>违约与价格波动：手上有债时的功课</h2>
+  <p>买债之后最常见的两种「意外」：一是<b>价格波动</b>——利率环境变了，市值起伏，但只要发行人不违约、你持有到期，票面承诺仍然有效；二是<b>信用恶化</b>——评级下调、行业变差，价格大跌，这时要重新审视的是「还钱能力」，而不是急着按情绪按钮。下面这个情景，练一练。</p>
+
+  <div class="scenario" data-scenario-group>
+    <p class="sc-title">🗞️ 情景：持仓债券的评级展望被调为「负面」</p>
+    <p class="sc-desc">你持有某 BBB 级公司债（虚构情景）。今晚新闻：行业景气下滑，评级机构把展望调为负面（评级暂未下调），债券价格已下跌 4%。你怎么做？</p>
+    <div class="sc-opts">
+      <button class="sc-opt" data-feedback="情绪化的「全清仓」未必最优：价格可能已经反映预期。先弄清两件事——发行人短期要还的钱有多少、账上的现金够不够；再检查它在整个组合里占多少，<b>先想清楚再动手</b>。">立刻全部卖出，从此不碰债券</button>
+      <button class="sc-opt" data-feedback="✅ <b>这正是教科书式反应。</b>评级展望变化是「请重新检查」的信号，不是「立刻逃跑」的哨声：①核对发行人偿债能力（现金、债务到期结构）；②检查这只债在自己组合里的仓位与集中度；③判断价格下跌是否已充分反映风险，再决定加、减还是不动。<b>先想清楚再动手</b>。">重新检查发行人偿债能力与组合信用敞口，再决定加减</button>
+      <button class="sc-opt" data-feedback="「越跌越买」只在有独立理由时才成立：跌 4% 可能是定价修正的开始。没有把偿债能力查清楚之前，抄底只是把运气当策略。">新闻不好就重仓抄底，博反弹</button>
+      <button class="sc-opt" data-feedback="装睡不能消除信用风险。票息是给「承担风险」的报酬——风险变了，至少要睁眼看一看。">只盯着票息，装作没看见</button>
+    </div>
+    <div class="sc-result" data-scenario-result></div>
+  </div>
+
+  <div class="quiz" data-quiz="ch8-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>市场利率从 3% 升到 5%，一张票息 4% 的已发行债券，二手价格通常会？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="反了：利率升 → 新债更香 → 旧债要打折才卖得掉，价格应该下跌。"><span class="letter">A</span><span>上涨</span></button>
+      <button class="qopt" data-correct="true" data-explain="新债利率更高，旧债吸引力下降，只能折价出售——这就是跷跷板：利率那头翘起，价格那头下沉。"><span class="letter">B</span><span>下跌</span></button>
+      <button class="qopt" data-correct="false" data-explain="票息虽然固定，但二手价格跟着市场利率走，这是债券价格的日常，不是异常。"><span class="letter">C</span><span>不变，票息是写死的</span></button>
+      <button class="qopt" data-correct="false" data-explain="债券价格主要由利率与信用决定，与股市涨跌只是间接受情绪影响，不是主导。"><span class="letter">D</span><span>取决于股市涨跌</span></button>
+    </div>
+    <div class="qfeedback"></div>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-card"><h5>债券 = 可转让借条</h5><p>面值、票息、到期日写在纸上；二手转让价格天天变，这个市场就是债市。</p></div>
+    <div class="summary-card"><h5>利率与价格坐跷跷板</h5><p>利率 ↑ → 旧债折价；利率 ↓ → 旧债溢价。方向一次记牢。</p></div>
+    <div class="summary-card"><h5>久期 = 摆动幅度</h5><p>久期 5 ≈ 利率变 1 点，价格反着变约 5%。怕晃就选短久期。</p></div>
+    <div class="summary-card"><h5>评级是坐标不是担保</h5><p>信用阶梯决定票息高低；高收益 = 高风险的马甲，坏消息要先查偿债能力。</p></div>
+  </div>
+</section>
+
+<section class="chapter-end">
+  <div class="end-note"><b>读完啦？</b>你已看懂借条的四个词、跷跷板与久期、信用阶梯，也练过了坏消息来了怎么办。下一章：基金与 ETF——把钱交给「拼车司机」，费率却是你唯一能百分之百确定的东西。</div>
+  <button class="btn primary" data-complete="8" data-next="ch09.html">标记本章完成 ✓</button>
+</section>
+<div class="pn-nav">
+  <a class="pn-card" href="ch07.html"><small>◀ PREV · 07</small><b>股票分析</b></a>
+  <a class="pn-card next" href="ch09.html"><small>NEXT · 09 ▶</small><b>基金与 ETF</b></a>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel"><h4>本章目录</h4><nav class="toc-nav">
+    <a href="#sec-1"><i>01</i>从一张借条说起</a>
+    <a href="#sec-2"><i>02</i>四个词，翻一遍就懂</a>
+    <a href="#sec-3"><i>03</i>利率跷跷板</a>
+    <a href="#sec-4"><i>04</i>久期：支点直觉</a>
+    <a href="#sec-5"><i>05</i>信用评级阶梯</a>
+    <a href="#sec-6"><i>06</i>违约与价格波动情景</a>
+  </nav></div>
+  <div class="toc-panel"><h4>学习进度</h4><div class="pbar"><i data-progressbar></i></div><p class="ptext">已完成 <b data-progress></b> 章 / 共 12 章</p></div>
+  <div class="toc-panel"><h4>课程导航</h4><nav class="toc-nav">
+    <a href="ch07.html"><i>◀</i>上一课：股票分析</a>
+    <a href="ch09.html"><i>▶</i>下一课：基金与 ETF</a>
+  </nav></div>
+</aside>
+</div>
+
+<footer class="footer wrap frow">
+  <div class="fbrand"><span class="brandmark">慢</span>慢慢投资 · INVEST ACADEMY V2</div>
+  <div class="small">第 8 章 · 债券与利率 · 所有数字均为教学示例</div>
+</footer>
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何证券、基金或买卖时点，不承诺收益。示例数字均为教学假设，请以所在地正式文件与合资格专业人士意见为准。</div>
+</main>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+<script>
+/* 页面自定义：利率跷跷板联动（滑块 rate → SVG 跷跷板角度 + 价格） */
+(() => {
+  'use strict';
+  const plank = document.getElementById('seePlank');
+  const priceC = document.getElementById('seePriceC');
+  const rateC = document.getElementById('seeRateC');
+  const priceTxt = document.getElementById('seePriceTxt');
+  const rateTxt = document.getElementById('seeRateTxt');
+  const dirEl = document.getElementById('seeDir');
+  const rateInput = document.querySelector('[data-var="rate"]');
+  const priceOf = r => Math.max(60, 100 * (1 - 4.5 * (r - 4) / 100));
+  const paint = v => {
+    if (!plank) return;
+    const P = priceOf(v);
+    const tilt = Math.max(-13, Math.min(13, (100 - P) * 0.55));
+    plank.setAttribute('transform', 'rotate(' + tilt.toFixed(2) + ' 320 150)');
+    rateC.setAttribute('r', (9 + v * 1.1).toFixed(1));
+    rateTxt.textContent = v.toFixed(1) + '%';
+    priceC.setAttribute('r', Math.max(10, Math.min(19, 9 + (P - 78) * 0.32)).toFixed(1));
+    priceTxt.textContent = '¥' + P.toFixed(0);
+    dirEl.textContent = v > 4.05 ? '利率高于 4% → 价格折价 ↓'
+      : v < 3.95 ? '利率低于 4% → 价格溢价 ↑' : '利率 ≈ 票息 → 价格贴近面值';
+    dirEl.style.color = v > 4.05 ? 'var(--coral)' : v < 3.95 ? 'var(--mint)' : 'var(--ink-soft)';
+  };
+  window.APP.onVar((name, val) => { if (name === 'rate') paint(val); });
+  if (rateInput) paint(+rateInput.value);
+})();
+</script>
+</body></html>

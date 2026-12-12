@@ -1,0 +1,246 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 5 章｜资产配置 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="blue" data-chapter="5">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg><b><i>已完成</i><span data-ring-text>0%</span></b></div>
+  </div>
+</div></header>
+<main>
+<!-- ============ HERO ============ -->
+<section class="chapter-hero"><div class="wrap">
+  <div class="breadcrumbs"><a href="index.html">首页</a> / 第 5 章</div>
+  <div class="cnum-big">05</div>
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <span class="eyebrow">CHAPTER 05 · ASSET ALLOCATION</span>
+  <h1>决定体验的不是选股，<span class="gradtext">是比例。</span></h1>
+  <p class="lead">资产配置回答一个问题：你的钱，各有多少暴露在哪些风险面前。它不预测明天谁涨，而是设计一套「涨了不飘、跌了不慌」的结构。</p>
+  <div class="goal-box"><b>本章你将学会</b>
+    <ul>
+      <li>为什么比例比选股更影响长期结果</li>
+      <li>相关性：分散的原理与它的边界</li>
+      <li>用沙盒搭一个自己的三资产组合</li>
+      <li>再平衡：让组合回到正轨的机械规则</li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ============ SEC 1 配置优先 ============ -->
+<section class="chapter-section" id="sec-1">
+  <h2>先定比例，再谈标的</h2>
+  <p>两个人同样持有「一只很棒的股票基金」，一个 90% 仓位、一个 30% 仓位，跌 30% 时的生活状态完全不同。学术研究的常见结论是：<b>资产比例的长期差异，远大于同类内换标的的差异</b>。这不是说选标的不重要，而是说它的排序在配置之后。</p>
+
+  <div class="block analogy"><span class="block-tag">类比</span><p>「鸡蛋与篮子」被讲歪了：分散不是把鸡蛋放进 10 个一模一样的篮子（一摔全碎），而是放进<b>不会同时落地</b>的篮子——有的挂气球上，有的放船上。看的是「什么时候倒」，不是「几个篮子」。</p></div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「按年龄套公式」：30 岁就该 70% 股票？年龄只是背景之一。收入稳定性、家庭责任、负债、近期大额支出、第 3 章的三环承受度——都会移动这个比例。公式可以当起点，不能当答案。</p>
+  </div>
+</section>
+
+<!-- ============ SEC 2 相关性 ============ -->
+<section class="chapter-section" id="sec-2">
+  <h2>相关性：两个人的舞步</h2>
+  <p>相关性描述两个资产<b>一起动的程度</b>：+1 是同起同落，-1 是你涨我跌，0 是各跳各的。分散有效的核心，就是把钱放到舞步不一致的资产上。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 舞步对照</span>
+    <svg viewBox="0 0 620 320" role="img" aria-label="相关性示意：同步舞步与反步舞步">
+      <text x="170" y="34" fill="var(--coral)" font-size="13" font-weight="800" text-anchor="middle">相关性 +1 · 同步</text>
+      <path class="drawline" d="M40 100 C80 60 120 60 160 100 S240 140 280 60" fill="none" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/>
+      <path class="drawline d2" d="M40 110 C80 70 120 70 160 110 S240 150 280 70" fill="none" stroke="var(--coral)" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+      <text x="170" y="180" fill="var(--muted)" font-size="11.5" text-anchor="middle">一起涨一起跌：人数再多，风险≈一只</text>
+      <text x="460" y="34" fill="var(--mint)" font-size="13" font-weight="800" text-anchor="middle">低相关 · 各走各的</text>
+      <path class="drawline d2" d="M340 100 C380 60 420 130 460 90 S540 60 580 95" fill="none" stroke="var(--mint)" stroke-width="3.5" stroke-linecap="round"/>
+      <path class="drawline d3" d="M340 120 C380 130 420 70 460 115 S540 120 580 80" fill="none" stroke="var(--mint)" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+      <text x="460" y="180" fill="var(--muted)" font-size="11.5" text-anchor="middle">波动互相抵消一部分：组合更稳</text>
+      <path class="drawline" d="M60 260 C140 240 180 295 300 262 S500 240 560 270" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+      <text x="310" y="305" fill="var(--blue)" font-size="12" font-weight="700" text-anchor="middle">组合（两者相加）：整体路径明显更平滑</text>
+    </svg>
+    <figcaption>分散的收益来自<b>舞步差异</b>，不来自持有数量——8 只持仓高度重叠的基金，只有一只的舞步。</figcaption>
+  </figure>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「历史相关性 -1，稳了」。相关性不是物理常数：危机时刻，各类资产常被「一起卖」——相关性集体向上跳，分散效果临时失效。所以分散能<b>减轻</b>冲击，不是<b>免疫</b>冲击。</p>
+  </div>
+</section>
+
+<!-- ============ SEC 3 配置沙盒 ============ -->
+<section class="chapter-section" id="sec-3">
+  <h2>互动沙盒：搭一个三资产组合</h2>
+  <p>拖动股票比例，债券与现金按固定 2:1 分掉剩余额度。观察占比条与「组合年波动示意」的变化——体会比例如何直接改写你的坐席高度。</p>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🎛️</span><div><h4>三资产配置沙盒</h4><p>示例波动率：股票 18% / 债券 5% / 现金 0.5%（教学假设）</p></div></div>
+    <div class="slider-row">
+      <div class="slider-label"><span>股票类占比</span><output data-bind="stock" data-fmt="pct0">60%</output></div>
+      <input type="range" data-var="stock" min="10" max="90" step="5" value="60" aria-label="股票类占比">
+    </div>
+    <div class="result-panel" style="margin-top:14px">
+      <div class="kv"><span class="rlabel">债券类（剩余 × 2/3）</span><span class="big" data-fx="(100-{stock})*2/3" data-fmt="pct0">27%</span></div>
+      <div class="kv"><span class="rlabel">现金类（剩余 × 1/3）</span><span class="big" data-fx="(100-{stock})/3" data-fmt="pct0">13%</span></div>
+      <div class="kv"><span class="rlabel">组合年波动示意</span><span class="big" data-fx="{stock}*0.18+((100-{stock})*2/3)*0.05+((100-{stock})/3)*0.005" data-fmt="pct1">11.9%</span></div>
+    </div>
+    <div class="segbar" style="margin-top:16px">
+      <i id="segStock" style="background:#6c8cff;width:60%">股票</i>
+      <i id="segBond" style="background:#ffb454;width:27%">债</i>
+      <i id="segCash" style="background:#2dd6a8;width:13%">现金</i>
+    </div>
+    <div class="legend">
+      <span><i style="background:#6c8cff"></i>股票类（弹性大）</span>
+      <span><i style="background:#ffb454"></i>债券类（缓冲垫）</span>
+      <span><i style="background:#2dd6a8"></i>现金类（安全垫）</span>
+    </div>
+    <div class="callout info" style="margin-bottom:0"><b>怎么用这张表</b>：把「组合波动示意」当作体感刻度——若 12% 的年度起伏让你想清仓，就往左拖；若 8% 涨幅让你嫌慢，就往右拖。<b>比例没有标准答案，只有和你三环承受度的匹配度。</b></div>
+  </div>
+</section>
+
+<!-- ============ SEC 4 再平衡 ============ -->
+<section class="chapter-section" id="sec-4">
+  <h2>再平衡：把漂移的组合拉回来</h2>
+  <p>市场一涨一跌，比例就会漂移：原本 60/30/10 的组合，牛市后可能变成 75/20/5——你「什么都没做」，风险却悄悄升级了。再平衡就是<b>定期或按阈值</b>把比例拉回目标：卖掉涨多的、补进跌多的。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 漂移与拉回</span>
+    <svg viewBox="0 0 620 320" role="img" aria-label="组合漂移与再平衡三阶段柱状图">
+      <line x1="50" y1="270" x2="590" y2="270" stroke="var(--line-strong)" stroke-width="2"/>
+      <!-- 阶段一 -->
+      <g class="fadein-el"><text x="130" y="30" fill="var(--ink)" font-size="13" font-weight="700" text-anchor="middle">期初 60/30/10</text>
+        <rect x="85" y="118" width="40" height="152" rx="5" class="growbar" style="fill:var(--blue);animation-delay:.1s"/>
+        <rect x="130" y="185" width="40" height="85" rx="5" class="growbar" style="fill:var(--amber);animation-delay:.2s"/>
+        <rect x="175" y="232" width="40" height="38" rx="5" class="growbar" style="fill:var(--mint);animation-delay:.3s"/></g>
+      <!-- 阶段二 -->
+      <g class="fadein-el f2"><text x="320" y="30" fill="var(--coral)" font-size="13" font-weight="700" text-anchor="middle">三年后漂移 75/20/5</text>
+        <rect x="275" y="83" width="40" height="187" rx="5" class="growbar" style="fill:var(--blue);animation-delay:.5s"/>
+        <rect x="320" y="200" width="40" height="70" rx="5" class="growbar" style="fill:var(--amber);animation-delay:.6s"/>
+        <rect x="365" y="243" width="40" height="27" rx="5" class="growbar" style="fill:var(--mint);animation-delay:.7s"/>
+        <text x="320" y="300" fill="var(--coral)" font-size="11" text-anchor="middle">风险悄悄升级 ⚠</text></g>
+      <!-- 阶段三 -->
+      <g class="fadein-el f3"><text x="510" y="30" fill="var(--mint)" font-size="13" font-weight="700" text-anchor="middle">再平衡 → 回到 60/30/10</text>
+        <rect x="465" y="118" width="40" height="152" rx="5" class="growbar" style="fill:var(--blue);animation-delay:.9s"/>
+        <rect x="510" y="185" width="40" height="85" rx="5" class="growbar" style="fill:var(--amber);animation-delay:1s"/>
+        <rect x="555" y="232" width="40" height="38" rx="5" class="growbar" style="fill:var(--mint);animation-delay:1.1s"/>
+        <text x="510" y="300" fill="var(--mint)" font-size="11" text-anchor="middle">卖高买低，纪律执行 ✓</text></g>
+    </svg>
+    <figcaption>再平衡<b>不是预测市场</b>，是维护当初你为自己定下的风险水平。</figcaption>
+  </figure>
+
+  <div class="steps">
+    <div class="step-item"><div><h5>日历规则</h5><p>每年（或每半年）固定检查一次并拉回。省心，代价是偏离可能在中途已经很大。</p></div></div>
+    <div class="step-item"><div><h5>阈值规则</h5><p>任一资产偏离目标超过 ±5%（自定义）就操作。更贴身，代价是要偶尔「逆着情绪动手」。</p></div></div>
+    <div class="step-item"><div><h5>共同前提</h5><p>动手前先算交易成本与税务影响（第 12 章），并确认目标本身没变——比例该改的是人生变了，不是行情变了。</p></div></div>
+  </div>
+
+  <div class="quiz" data-quiz="ch5-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>你的目标比例是 60/40（股票/债券）。股票大涨后变成 75/25。按「±5% 阈值规则」，正确动作是——</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="恰好相反：涨出来的 15 个点没有改变「股票更贵」的事实，但确实改变了你的风险敞口。"><span class="letter">A</span><span>涨得好说明趋势对，把债券也换成绩优股</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。偏离超过阈值就机械执行：卖股买债回到 60/40。它卖掉的是「风险升级」，不是「行情观点」。"><span class="letter">B</span><span>卖出部分股票、买入债券，拉回 60/40</span></button>
+      <button class="qopt" data-correct="false" data-explain="什么都不做也是一种「决定」——默认接受了更高的风险水平，且未经你同意。"><span class="letter">C</span><span>不动，让利润奔跑</span></button>
+      <button class="qopt" data-correct="false" data-explain="全清仓回到起点，不是再平衡，是推倒重来；先想想目标是否真的变了。"><span class="letter">D</span><span>全部卖出，等大跌再进场</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+
+  <div class="quiz" data-quiz="ch5-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>「我持有了 8 只不同名字的基金，已经很分散了。」最该追问的一句是——</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="true" data-explain="对。穿透到最底层：持仓重叠吗？行业/地区/币种分散吗？答案常常是「8 只≈1.5 只」。"><span class="letter">A</span><span>这 8 只的底层持仓，重叠度有多高？</span></button>
+      <button class="qopt" data-correct="false" data-explain="成立时间与历史排名衡量的是过去，不是分散度；持仓重叠的老牌基金比比皆是。"><span class="letter">B</span><span>这 8 只过去排名高不高？</span></button>
+      <button class="qopt" data-correct="false" data-explain="第 9 章讲费率；但费率再低，也不改变「底层同涨同跌」的集中风险。"><span class="letter">C</span><span>这 8 只费率便宜吗？</span></button>
+      <button class="qopt" data-correct="false" data-explain="「多」本身不解决问题——关键永远是底层风险来源有几个。"><span class="letter">D</span><span>要不要再买 2 只凑满 10 只？</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 5 自检 ============ -->
+<section class="chapter-section" id="sec-5">
+  <h2>集中度自检清单</h2>
+  <p>勾选状态保存在本机。有两项以上没勾，说明你的「分散」可能只是数量游戏。</p>
+  <div class="checklist">
+    <label class="check-item"><input type="checkbox" data-check="c5-1"><span>我知道最大单一持仓占组合的百分比（＜20%？）</span></label>
+    <label class="check-item"><input type="checkbox" data-check="c5-2"><span>我检查过各基金的穿透持仓，重叠度不高</span></label>
+    <label class="check-item"><input type="checkbox" data-check="c5-3"><span>我的工资、房产与投资不在同一个行业/地区独木桥上</span></label>
+    <label class="check-item"><input type="checkbox" data-check="c5-4"><span>我的组合里没有任何一只占比超过 10% 的「自信仓」</span></label>
+    <label class="check-item"><input type="checkbox" data-check="c5-5"><span>我写下了目标比例与再平衡触发条件</span></label>
+    <label class="check-item"><input type="checkbox" data-check="c5-6"><span>我接受「分散在极端时期会临时失效」这个事实</span></label>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-card"><h5>比例先于标的</h5><p>配置决定你坐多高的过山车，选股只决定车厢颜色。长期体验主要来自前者。</p></div>
+    <div class="summary-card"><h5>分散看舞步</h5><p>相关性低才叫分散；数量多、舞步一致，只是把同一只篮子复印了 8 份。</p></div>
+    <div class="summary-card"><h5>漂移要拉回</h5><p>涨跌会悄悄改变你的风险水平；再平衡是执行纪律，不是市场预测。</p></div>
+    <div class="summary-card"><h5>极端时期会失效</h5><p>危机时资产可能同跌。分散减轻冲击、延长跑道，但不提供保险。</p></div>
+  </div>
+</section>
+
+<div class="chapter-end">
+  <div>
+    <div class="kicker">CHAPTER 05 DONE</div>
+    <h3 style="font:600 22px var(--serif)">结构搭好了，接下来给时间加点魔法。</h3>
+    <p class="end-note">复利与定投——雪球怎么滚、72 法则怎么口算、定投到底比一把梭好在哪。</p>
+    <button class="btn primary" data-complete="5" data-next="ch06.html">标记第 5 章完成</button>
+  </div>
+  <div class="pn-nav">
+    <a class="pn-card" href="ch04.html"><small>← PREV</small><b>第 4 章 · 资产类别</b></a>
+    <a class="pn-card next" href="ch06.html"><small>NEXT →</small><b>第 6 章 · 复利与定投</b></a>
+  </div>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel">
+    <h4>本页目录</h4>
+    <nav class="toc-nav">
+      <a href="#sec-1"><i>01</i>先定比例</a>
+      <a href="#sec-2"><i>02</i>相关性舞步</a>
+      <a href="#sec-3"><i>03</i>配置沙盒</a>
+      <a href="#sec-4"><i>04</i>再平衡</a>
+      <a href="#sec-5"><i>05</i>自检与小结</a>
+    </nav>
+  </div>
+  <div class="toc-panel">
+    <h4>课程进度</h4>
+    <div class="pbar"><i data-progressbar></i></div>
+    <p class="ptext">已完成 <b data-progress>0 / 12</b> 章</p>
+  </div>
+  <div class="toc-panel">
+    <h4>快速跳转</h4>
+    <nav class="toc-nav">
+      <a href="ch04.html"><i>04</i>上一课 · 资产类别</a>
+      <a href="ch06.html"><i>06</i>下一课 · 复利与定投</a>
+    </nav>
+  </div>
+</aside>
+</div>
+
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何资产比例或买卖时点，不承诺收益。沙盒中的波动率为教学假设，实际产品规则与税务以所在地正式文件为准。</div>
+</main>
+<footer class="footer"><div class="wrap frow">
+  <span class="fbrand"><span class="brandmark" style="width:30px;height:30px;font-size:14px;border-radius:9px">慢</span>慢慢投资 v2 · 第 5 章</span>
+  <span>进度保存在本机浏览器</span>
+  <a href="index.html">回课程地图 →</a>
+</div></footer>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+<script>
+/* 三资产沙盒：segbar 联动 */
+const segS=document.getElementById('segStock'),segB=document.getElementById('segBond'),segC=document.getElementById('segCash');
+function paintSeg(){
+  const s=window.VARS.stock??60, rest=100-s, b=rest*2/3, c=rest/3;
+  segS.style.width=s+'%'; segS.textContent='股票 '+Math.round(s)+'%';
+  segB.style.width=b+'%'; segB.textContent=b>=10?('债 '+Math.round(b)+'%'):'';
+  segC.style.width=c+'%'; segC.textContent=c>=10?('现金 '+Math.round(c)+'%'):'';
+}
+window.APP.onVar(name=>{ if(name==='stock') paintSeg(); });
+paintSeg();
+</script>
+</body></html>

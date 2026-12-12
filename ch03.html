@@ -1,0 +1,275 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 3 章｜理解风险 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="coral" data-chapter="3">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg><b><i>已完成</i><span data-ring-text>0%</span></b></div>
+  </div>
+</div></header>
+<main>
+<!-- ============ HERO ============ -->
+<section class="chapter-hero"><div class="wrap">
+  <div class="breadcrumbs"><a href="index.html">首页</a> / 第 3 章</div>
+  <div class="cnum-big">03</div>
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <span class="eyebrow">CHAPTER 03 · UNDERSTANDING RISK</span>
+  <h1>风险不是一句<span class="gradtext">「波动大」</span>就能说完的。</h1>
+  <p class="lead">价格上蹿下跳只是风险的一种。这一章把风险拆成五种面孔，讲清「跌下去容易、涨回来难」的不对称数学，再教你分辨自己到底能承受多少。</p>
+  <div class="goal-box"><b>本章你将学会</b>
+    <ul>
+      <li>分辨波动、回撤、信用、流动性、通胀汇率五种风险</li>
+      <li>心算「跌 X% 要涨多少才回本」</li>
+      <li>区分风险能力、风险意愿与风险需求</li>
+      <li>用压力测试提前演练最坏情形</li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ============ SEC 1 五种风险 ============ -->
+<section class="chapter-section" id="sec-1">
+  <h2>风险的五张面孔</h2>
+  <p>问一个人「投资有风险吗」，得到的答案常是「会跌」。但下跌只是表皮。下面五张面孔，任何一张都可能让你亏钱或错过目标。</p>
+
+  <div class="tabs">
+    <div class="tabbtns">
+      <button data-tab="r1">🎢 波动</button>
+      <button data-tab="r2">⛰️ 回撤</button>
+      <button data-tab="r3">💸 信用</button>
+      <button data-tab="r4">🚪 流动性</button>
+      <button data-tab="r5">🌡️ 通胀汇率</button>
+    </div>
+    <div class="tabpanel" data-panel="r1"><div class="card">
+      <h3>波动：价格的呼吸</h3>
+      <p>波动描述价格在一段时间内上下起伏的<b>幅度</b>。它本身不是亏损——只有你在低点被迫卖出时，波动才兑现成损失。反过来说，愿意接受波动，是换取长期回报的主要门票之一。</p>
+      <svg viewBox="0 0 520 110" style="margin-top:10px"><path class="drawline" d="M20 70 L60 45 L95 80 L135 35 L175 65 L215 30 L260 72 L305 40 L350 62 L395 28 L445 55 L500 35" fill="none" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/><text x="20" y="102" fill="var(--muted)" font-size="11">价格上蹿下跳，但趋势可以向上</text></svg>
+      <div class="block analogy"><span class="block-tag">类比</span><p>波动像走山路：路会颠，但只要车没翻、你也别半路跳车，颠簸本身不是事故。</p></div>
+    </div></div>
+    <div class="tabpanel" data-panel="r2"><div class="card">
+      <h3>回撤：从山顶到谷底的落差</h3>
+      <p>回撤衡量资产从<b>历史高点跌到后续低点</b>的幅度。它是投资者的真实体感：账户从 +40% 回到 -15%，痛苦远大于数字变化。回撤越深，回到前高所需的涨幅越大（下一节专门算这笔账）。</p>
+      <svg viewBox="0 0 520 110" style="margin-top:10px"><path class="drawline" d="M20 85 C70 75 90 40 140 35 C190 30 210 45 250 80 C290 95 320 95 360 70 C400 55 450 40 500 32" fill="none" stroke="var(--coral)" stroke-width="3.5" stroke-linecap="round"/><circle cx="140" cy="35" r="5" fill="var(--mint)"/><circle cx="290" cy="97" r="5" fill="var(--coral)"/><text x="120" y="22" fill="var(--mint)" font-size="11" font-weight="700">高点</text><text x="270" y="90" fill="var(--coral)" font-size="11" font-weight="700">低点 = 回撤</text></svg>
+      <div class="block analogy"><span class="block-tag">类比</span><p>回撤像爬到山顶后发现要下到谷底再爬回来——下得越深，回来花的腿力越多。</p></div>
+    </div></div>
+    <div class="tabpanel" data-panel="r3"><div class="card">
+      <h3>信用风险：对方还不上</h3>
+      <p>只要你的回报依赖某个机构「按时按约定付钱」，就存在信用风险：债券发行人违约、理财底层借款人赖账、平台暴雷。它不看你多镇定，只看<b>对方的偿付能力</b>。分散到多个互不相关的发行人，是基本防御。</p>
+      <svg viewBox="0 0 520 100" style="margin-top:10px"><text x="30" y="60" fill="var(--ink-soft)" font-size="15">你 ──借条──▶ 借款人</text><path class="drawline d2" d="M120 55 L210 55" stroke="var(--mint)" stroke-width="3"/><text x="330" y="60" fill="var(--coral)" font-size="15">✂ 还不上 = 本金受损</text><path class="drawline d3" d="M330 55 L370 55" stroke="var(--coral)" stroke-width="3" stroke-dasharray="4 5"/></svg>
+      <div class="block misconception"><span class="block-tag">常见误区</span><p>「大机构=绝对安全」。机构规模与单笔产品违约是两回事，历史上并不缺大机构旗下产品出事的案例。</p></div>
+    </div></div>
+    <div class="tabpanel" data-panel="r4"><div class="card">
+      <h3>流动性风险：想卖卖不掉</h3>
+      <p>流动性是「以合理价格快速变现」的能力。有些资产看似在涨，可你想卖时发现：买家稀少、要打很大折才成交、或根本有锁定期。急需用钱时被迫贱卖，是流动性风险兑现的典型场景。</p>
+      <svg viewBox="0 0 520 100" style="margin-top:10px"><rect x="60" y="20" width="120" height="60" rx="10" fill="rgba(255,107,129,.12)" stroke="var(--coral)"/><text x="120" y="55" fill="var(--ink-soft)" font-size="12" text-anchor="middle">你的资产</text><rect x="360" y="20" width="100" height="60" rx="10" fill="rgba(45,214,168,.1)" stroke="var(--mint)"/><text x="410" y="55" fill="var(--ink-soft)" font-size="12" text-anchor="middle">市场出口</text><path class="dashflow" d="M180 50 L360 50" stroke="var(--coral)" stroke-width="3"/><path d="M270 38 L270 62 M258 44 L270 50 L258 56" stroke="var(--coral)" stroke-width="3" fill="none"/><text x="272" y="90" fill="var(--muted)" font-size="11" text-anchor="middle">门窄了：折价、排队、锁定期</text></svg>
+    </div></div>
+    <div class="tabpanel" data-panel="r5"><div class="card">
+      <h3>通胀与汇率：看不见的小偷</h3>
+      <p>账户数字没变，购买力却在缩水——这是通胀风险的日常。持有外币资产还要面对汇率波动：折算回本币时可能「赚了行情、亏了汇率」。第 2 章算过：名义回报 4%、通胀 3%，实际购买力只增长约 0.97%。</p>
+      <svg viewBox="0 0 520 100" style="margin-top:10px"><rect class="fadein-el" x="60" y="25" width="180" height="50" rx="12" fill="rgba(45,214,168,.12)" stroke="var(--mint)"/><text x="150" y="55" fill="var(--ink-soft)" font-size="12" text-anchor="middle">¥100 的购买力</text><rect class="fadein-el f2" x="330" y="25" width="120" height="50" rx="12" fill="rgba(255,180,84,.12)" stroke="var(--amber)"/><text x="390" y="55" fill="var(--ink-soft)" font-size="12" text-anchor="middle">十年后 ≈ ¥74*</text><path class="dashflow" d="M240 50 L330 50" stroke="var(--amber)" stroke-width="3"/><text x="390" y="92" fill="var(--muted)" font-size="10.5" text-anchor="middle">*按年通胀 3% 缩水示意</text></svg>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ SEC 2 不对称数学 ============ -->
+<section class="chapter-section" id="sec-2">
+  <h2>跌下去容易，涨回来难：不对称的数学</h2>
+  <p>亏损和回本用的是<b>不同的基数</b>：亏损按原价算，回本按剩余的钱算。所以跌 20% 只要涨 25%，而跌 50% 要涨 100%——这道算术，决定了你对回撤的一切态度。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 回本阶梯</span>
+    <svg viewBox="0 0 620 320" role="img" aria-label="不同跌幅所需的回本涨幅阶梯图">
+      <line x1="60" y1="280" x2="580" y2="280" stroke="var(--line-strong)" stroke-width="2"/>
+      <g class="fadein-el">
+        <rect x="90" y="212" width="70" height="68" rx="8" class="growbar" style="fill:var(--blue);animation-delay:.1s"/>
+        <text x="125" y="204" fill="var(--ink-soft)" font-size="13" font-weight="700" text-anchor="middle">+11%</text>
+        <text x="125" y="302" fill="var(--muted)" font-size="11" text-anchor="middle">跌10%</text>
+      </g>
+      <g class="fadein-el f2">
+        <rect x="200" y="168" width="70" height="112" rx="8" class="growbar" style="fill:var(--cyan);animation-delay:.25s"/>
+        <text x="235" y="160" fill="var(--ink-soft)" font-size="13" font-weight="700" text-anchor="middle">+25%</text>
+        <text x="235" y="302" fill="var(--muted)" font-size="11" text-anchor="middle">跌20%</text>
+      </g>
+      <g class="fadein-el f3">
+        <rect x="310" y="110" width="70" height="170" rx="8" class="growbar" style="fill:var(--amber);animation-delay:.4s"/>
+        <text x="345" y="102" fill="var(--ink-soft)" font-size="13" font-weight="700" text-anchor="middle">+67%</text>
+        <text x="345" y="302" fill="var(--muted)" font-size="11" text-anchor="middle">跌40%</text>
+      </g>
+      <g class="fadein-el f4">
+        <rect x="420" y="40" width="70" height="240" rx="8" class="growbar" style="fill:var(--coral);animation-delay:.55s"/>
+        <text x="455" y="32" fill="var(--coral)" font-size="14" font-weight="800" text-anchor="middle">+100%</text>
+        <text x="455" y="302" fill="var(--muted)" font-size="11" text-anchor="middle">跌50%</text>
+      </g>
+      <text x="60" y="330" fill="var(--muted)" font-size="11.5">横轴：假设跌幅 · 柱高：回到原点所需涨幅（教学示意）</text>
+    </svg>
+    <figcaption>跌幅每加深一档，所需回本涨幅<b>加速上升</b>——这就是为什么「控制回撤」比「追求弹性」更重要。</figcaption>
+  </figure>
+
+  <div class="block example"><span class="block-tag">算给你看</span>
+    <p>跌 50%：¥100 → ¥50。回本需要 ¥50 → ¥100，即 <b>100 ÷ 50 − 1 = +100%</b>。</p>
+    <p>而如果只跌 20%：¥100 → ¥80，回本只需 100 ÷ 80 − 1 = <b>+25%</b>。两者相差 4 倍。</p>
+  </div>
+
+  <div class="quiz" data-quiz="ch3-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>老王说：「跌 50% 不怕，等它涨 50% 我就回本了。」问题出在哪？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="方向对但幅度错：涨 50% 只是从 50 回到 75，还差 25。"><span class="letter">A</span><span>没有问题，跌 50% 涨 50% 正好抵消</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。回本基数是剩余的 ¥50，需要 +100% 才能回到 ¥100。亏损越深，回本越难。"><span class="letter">B</span><span>回本要按「剩余的钱」算基数，需涨 100%</span></button>
+      <button class="qopt" data-correct="false" data-explain="市场确实可能长期低迷，但这不是这道算术题的错误所在。"><span class="letter">C</span><span>市场可能永远涨不回来，所以说法错误</span></button>
+      <button class="qopt" data-correct="false" data-explain="通货膨胀与本题的算术错误无关，反而会让实际回本更难。"><span class="letter">D</span><span>通货膨胀会抵消涨幅</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 3 能力意愿需求 ============ -->
+<section class="chapter-section" id="sec-3">
+  <h2>你能承受多少？能力、意愿、需求三回事</h2>
+  <p>「我抗跌」这句话其实混了三件不同的事。把三者分开问，答案常常互相矛盾——而<b>最严格的那一条</b>，才是你真实的风险承受度。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 三环测试</span>
+    <svg viewBox="0 0 620 300" role="img" aria-label="风险能力、意愿、需求三环图">
+      <g class="fadein-el"><circle cx="245" cy="120" r="95" fill="rgba(45,214,168,.10)" stroke="var(--mint)" stroke-width="2"/><text x="190" y="90" fill="var(--mint)" font-size="14" font-weight="800">风险能力</text><text x="170" y="112" fill="var(--muted)" font-size="11">财务上亏得起吗</text><text x="170" y="130" fill="var(--muted)" font-size="11">应急金、负债、收入</text></g>
+      <g class="fadein-el f2"><circle cx="375" cy="120" r="95" fill="rgba(108,140,255,.10)" stroke="var(--blue)" stroke-width="2"/><text x="395" y="90" fill="var(--blue)" font-size="14" font-weight="800">风险意愿</text><text x="400" y="112" fill="var(--muted)" font-size="11">心理上扛得住吗</text><text x="400" y="130" fill="var(--muted)" font-size="11">睡得着？不慌卖？</text></g>
+      <g class="fadein-el f3"><circle cx="310" cy="185" r="95" fill="rgba(255,180,84,.10)" stroke="var(--amber)" stroke-width="2"/><text x="270" y="230" fill="var(--amber)" font-size="14" font-weight="800">风险需求</text><text x="262" y="252" fill="var(--muted)" font-size="11">目标要多少回报才够</text><text x="262" y="270" fill="var(--muted)" font-size="11">不够就得调目标，不是硬扛</text></g>
+      <text x="310" y="160" fill="var(--ink)" font-size="12" font-weight="700" text-anchor="middle">交集 =</text>
+      <text x="310" y="178" fill="var(--ink)" font-size="12" font-weight="700" text-anchor="middle">真实承受度</text>
+    </svg>
+    <figcaption>三者取<b>交集</b>，不是取平均：财务能力低时，心态再好也要把仓位降下来。</figcaption>
+  </figure>
+
+  <div class="block analogy"><span class="block-tag">类比</span><p>意愿像你想开多快的车，能力像这台车的刹车和轮胎，需求像你到底几点要到目的地。三样对齐，才谈得上「安全驾驶」。</p></div>
+
+  <div class="quiz" data-quiz="ch3-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>小李心态极好，自称「跌 40% 都睡得香」。但他的应急金只有 1 个月开销，还有一笔下个月要交的学费在投资账户里。他的真实风险承受能力——</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="心态好不改变财务事实：下个月的学费经不起 40% 的波动。"><span class="letter">A</span><span>很高，因为心理素质是关键</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。能力=财务上亏不亏得起。近期必用的钱 + 极薄的应急垫，让他的实际能力很低，与心态无关。"><span class="letter">B</span><span>很低，财务事实压过心理素质</span></button>
+      <button class="qopt" data-correct="false" data-explain="「需求」问的是目标要多少回报。这里的问题不在需求，而在能力与资金的错配。"><span class="letter">C</span><span>取决于他的收益目标有多高</span></button>
+      <button class="qopt" data-correct="false" data-explain="年龄本身不构成承受力，现金流、负债与用钱时点才是。"><span class="letter">D</span><span>看他年轻与否，年轻人天然能扛</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 4 压力测试实验室 ============ -->
+<section class="chapter-section" id="sec-4">
+  <h2>互动实验室：提前演练最坏情形</h2>
+  <p>与其等市场来测试你，不如自己先测。把假设的跌幅拖到让你「心里咯噔」的那一档，再看看回本需要什么——那个咯噔的位置，就是你真实意愿的边界。</p>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🧪</span><div><h4>压力测试 · ¥100,000</h4><p>拖动滑块模拟跌幅（纯数学演算，非预测）</p></div></div>
+    <p class="hint">先拖到 20% 看结果，再拖到 50% 对比回本涨幅的跳升。</p>
+    <div class="slider-row">
+      <div class="slider-label"><span>假设跌幅</span><output data-bind="loss" data-fmt="pct0">20%</output></div>
+      <input type="range" data-var="loss" min="0" max="60" step="5" value="20" aria-label="假设跌幅">
+    </div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">账户剩余</span><span class="big" data-fx="100000*(1-{loss}/100)" data-fmt="money">¥80,000</span></div>
+      <div class="kv"><span class="rlabel">回本所需涨幅</span><span class="big" data-fx="100/(100-{loss})*100-100" data-fmt="pct1">25.0%</span></div>
+      <div class="kv"><span class="rlabel">亏掉的金额</span><span class="big" data-fx="100000*{loss}/100" data-fmt="money">¥20,000</span></div>
+    </div>
+    <div class="callout info" style="margin-bottom:0"><b>自问</b>：如果你明天真的遇到这个跌幅，会改变用钱计划吗？会睡不着吗？会想卖吗？——答案暴露的是三环里你的<b>能力</b>与<b>意愿</b>，而不是市场的问题。</div>
+  </div>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🎲</span><div><h4>随机波动重放</h4><p>同一批「运气」，不同的路径（示意，非预测）</p></div></div>
+    <p class="hint">点击按钮重放：每次路径都不同，但同样会经历上涨、回撤与横盘。习惯这种形状，比预测它有用。</p>
+    <figure class="figure" style="margin:14px 0 0"><span class="fig-badge">图解 · 随机游走</span>
+      <svg id="walkSvg" viewBox="0 0 620 260" role="img" aria-label="随机波动路径示意"></svg>
+      <figcaption>所有路径都从 ¥100 出发。<b>结论不在某一条线</b>，而在于：回撤是常态，不是意外。</figcaption>
+    </figure>
+    <div style="margin-top:14px"><button class="btn ghost small" id="replayBtn">🎲 再走一条路径</button></div>
+  </div>
+</section>
+
+<!-- ============ SEC 5 小结 ============ -->
+<section class="chapter-section" id="sec-5">
+  <h2>本章小结</h2>
+  <div class="summary-grid">
+    <div class="summary-card"><h5>风险有五张面孔</h5><p>波动、回撤、信用、流动性、通胀汇率——检查投资前，五项都过一遍，而不是只问「会不会跌」。</p></div>
+    <div class="summary-card"><h5>亏损不对称</h5><p>跌 20% 要涨 25%，跌 50% 要涨 100%。控制回撤的优先级，高于追求短期弹性。</p></div>
+    <div class="summary-card"><h5>三环取交集</h5><p>能力（财务）、意愿（心理）、需求（目标）共同决定承受度，取最严格的那一条。</p></div>
+    <div class="summary-card"><h5>先自测再上场</h5><p>压力测试暴露你的真实边界；随机路径提醒你：回撤是常态，纪律比预测可靠。</p></div>
+  </div>
+
+  <div class="callout warn"><b>重要提醒</b>：分散投资与长期持有不保证避免亏损；本页所有演算均为教学假设。任何「风险评估问卷」都不能替代你对自己财务状况的诚实盘点。</div>
+</section>
+
+<div class="chapter-end">
+  <div>
+    <div class="kicker">CHAPTER 03 DONE</div>
+    <h3 style="font:600 22px var(--serif)">知道自己亏不起了，才配谈赚多少。</h3>
+    <p class="end-note">下一章开始认识资产：股票、债券、现金、基金……它们的回报与风险各从何来。</p>
+    <button class="btn primary" data-complete="3" data-next="ch04.html">标记第 3 章完成</button>
+  </div>
+  <div class="pn-nav">
+    <a class="pn-card" href="ch02.html"><small>← PREV</small><b>第 2 章 · 回报怎么算</b></a>
+    <a class="pn-card next" href="ch04.html"><small>NEXT →</small><b>第 4 章 · 资产类别</b></a>
+  </div>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel">
+    <h4>本页目录</h4>
+    <nav class="toc-nav">
+      <a href="#sec-1"><i>01</i>风险的五张面孔</a>
+      <a href="#sec-2"><i>02</i>不对称数学</a>
+      <a href="#sec-3"><i>03</i>能力·意愿·需求</a>
+      <a href="#sec-4"><i>04</i>互动实验室</a>
+      <a href="#sec-5"><i>05</i>本章小结</a>
+    </nav>
+  </div>
+  <div class="toc-panel">
+    <h4>课程进度</h4>
+    <div class="pbar"><i data-progressbar></i></div>
+    <p class="ptext">已完成 <b data-progress>0 / 12</b> 章</p>
+  </div>
+  <div class="toc-panel">
+    <h4>快速跳转</h4>
+    <nav class="toc-nav">
+      <a href="ch02.html"><i>02</i>上一课 · 回报怎么算</a>
+      <a href="ch04.html"><i>04</i>下一课 · 资产类别</a>
+    </nav>
+  </div>
+</aside>
+</div>
+
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何证券、基金或买卖时点，不承诺收益。所有演算为教学假设，实际规则与保障因地区而异，请以所在地正式文件为准。</div>
+</main>
+<footer class="footer"><div class="wrap frow">
+  <span class="fbrand"><span class="brandmark" style="width:30px;height:30px;font-size:14px;border-radius:9px">慢</span>慢慢投资 v2 · 第 3 章</span>
+  <span>进度保存在本机浏览器</span>
+  <a href="index.html">回课程地图 →</a>
+</div></footer>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+<script>
+/* 随机波动路径重放 */
+const svg = document.getElementById('walkSvg');
+function walk(){
+  const W=620,H=260,P=30;
+  let v=100, pts=[];
+  for(let i=0;i<80;i++){ v*= 1+((Math.random()-0.48)*0.06); v=Math.max(40,Math.min(220,v)); pts.push([i, v]); }
+  const yMin=Math.min(40,...pts.map(p=>p[1])), yMax=Math.max(120,...pts.map(p=>p[1]));
+  const X=i=>P+i/(80-1)*(W-P*1.3), Y=v=>H-P-(v-yMin)/(yMax-yMin)*(H-P*1.7);
+  let g='';
+  for(const gy of [100]){ g+='<line x1="'+P+'" x2="'+(W-P*.3)+'" y1="'+Y(gy)+'" y2="'+Y(gy)+'" stroke="rgba(160,180,255,.25)" stroke-dasharray="5 6"/><text x="'+(W-P*.3)+'" y="'+(Y(gy)-6)+'" fill="rgba(160,180,255,.6)" font-size="10" text-anchor="end">¥100 起点</text>'; }
+  const d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(' ');
+  g+='<path class="drawline" d="'+d+'" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linecap="round"/>';
+  const last=pts[79];
+  g+='<circle cx="'+X(79)+'" cy="'+Y(last[1])+'" r="5" fill="var(--coral)"/><text x="'+(X(79)-10)+'" y="'+(Y(last[1])-10)+'" fill="var(--ink-soft)" font-size="11" font-weight="700" text-anchor="end">¥'+Math.round(last[1])+'</text>';
+  svg.innerHTML=g;
+}
+document.getElementById('replayBtn').addEventListener('click',walk);
+walk();
+</script>
+</body></html>

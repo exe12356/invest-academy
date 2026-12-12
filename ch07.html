@@ -1,0 +1,346 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 7 章｜股票分析 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="amber" data-chapter="7">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44">
+      <circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg>
+      <b data-ring-text>0%</b></div>
+  </div>
+</div></header>
+<main>
+<section class="chapter-hero"><div class="wrap">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="cnum-big" aria-hidden="true">07</div>
+  <nav class="breadcrumbs"><a href="index.html">首页</a><span>/</span><span>第 7 章 · 股票分析</span></nav>
+  <span class="eyebrow">CHAPTER 07 · 股票分析</span>
+  <h1>买股票，就是买下<span class="gradtext">一门生意的一小块</span></h1>
+  <p class="lead">忘掉消息和 K 线，先回答三个朴素的问题：这门生意靠什么赚钱？赚的钱是真的吗？别人愿意为它出多少钱？</p>
+  <div class="goal-box"><b>🎯 本章你将学会</b><ul>
+    <li>用「分蛋糕」理解股东身份与回报的两种来源</li>
+    <li>用「商业模式三问」快速给一门生意做初筛</li>
+    <li>看懂三张报表各自回答什么问题，并学会互相核对</li>
+    <li>识破「收入增长」里的水分，理解股价 = 盈利 × 情绪</li>
+  </ul></div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ================= 1 股东=分蛋糕 ================= -->
+<section class="chapter-section" id="sec-1">
+  <h2>股东，就是分蛋糕的人</h2>
+  <p>上市公司把一整门生意切成几亿份「股份」。你买 100 股，就是这家公司小小的合伙人——不是猜涨跌的赌客。作为股东，你的回报只有两个正经来源：<b>一是分红</b>，公司赚钱后切下一块现金分给你；<b>二是留存再投资</b>，留下的利润继续投进生意，让明年的蛋糕更大，反映在股价上。消息、热点、大 V 观点都不改变蛋糕的大小，只改变别人愿意为这块蛋糕出的价。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 1</span>
+    <svg viewBox="0 0 640 280" role="img" aria-label="股东分蛋糕示意图">
+      <ellipse cx="250" cy="232" rx="180" ry="16" fill="rgba(160,180,255,.08)"/>
+      <circle cx="250" cy="150" r="82" fill="var(--amber)" opacity=".82"/>
+      <path d="M250 150 L332 103" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
+      <path d="M250 150 L332 197" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
+      <path d="M250 150 L250 68" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
+      <path d="M250 150 L168 103" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
+      <path d="M250 150 L168 197" stroke="rgba(11,16,32,.35)" stroke-width="3"/>
+      <path class="bob" d="M250 150 L335.7 100.5 A82 82 0 0 1 335.7 199.5 Z" fill="var(--gold)" stroke="rgba(11,16,32,.3)" transform="translate(52 0)"/>
+      <text x="420" y="118" fill="var(--gold)" font-size="13" font-weight="700">你的那一块</text>
+      <text x="420" y="138" fill="var(--muted)" font-size="12">分红（切下来吃）</text>
+      <text x="420" y="158" fill="var(--muted)" font-size="12">+ 留存利润（做大蛋糕）</text>
+      <path class="dashflow" d="M368 148 C 410 148 440 148 468 148" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
+      <rect x="470" y="122" width="96" height="52" rx="12" fill="var(--card-solid)" stroke="var(--line-strong)"/>
+      <text x="518" y="154" fill="var(--ink-soft)" font-size="13" text-anchor="middle">股东钱包</text>
+      <text x="250" y="258" fill="var(--muted)" font-size="12" text-anchor="middle">整块蛋糕 = 公司的净利润，切法由股东大会说了算</text>
+      <circle class="pulse-ring" cx="250" cy="150" r="40" fill="none" stroke="var(--amber)" stroke-width="1.5"/>
+    </svg>
+    <figcaption><b>股东的蛋糕</b>：分红是把利润切一块拿回家；留存利润则把蛋糕本身做大——两种回报，来源是同一个东西：这门生意赚到的真钱。</figcaption>
+  </div>
+
+  <div class="block analogy"><span class="block-tag">类比</span>
+    <p>你和三个朋友合伙开奶茶店，你出 10 万占 25%。今年店里净赚 8 万，你名下就是 2 万。店长提议：这 2 万里拿 8 千今年分给你们（<b>分红</b>），1 万 2 留下来开第二家店（<b>留存再投资</b>）。第二家店开起来后，你的「店」比原来更值钱了——那 1 万 2 没有消失，它变成了更大的蛋糕。股票同理，只是合伙人变成了几万个互不相识的股东。</p>
+  </div>
+
+  <div class="block example"><span class="block-tag">算给你看</span>
+    <p>虚构教学公司「小慢科技」今年净利润 2 亿元，总股本 1 亿股 → <b>每股收益 EPS = 2 亿 ÷ 1 亿 = 2 元</b>。公司决定分红 40%：每股分 0.8 元，剩下 1.2 元/股留在公司。假设你持有 1000 股：现金分红 800 元打进账户；同时公司拿着 1200 元对应的利润去扩产，如果生意继续赚钱，明年的 EPS 可能超过 2 元——这就是「一块吃掉、一块种回去」。</p>
+  </div>
+</section>
+
+<!-- ================= 2 商业模式三问 ================= -->
+<section class="chapter-section" id="sec-2">
+  <h2>商业模式三问：给生意做初筛</h2>
+  <p>看不懂的生意不碰。判断「懂不懂」，可以从三个问题开始。它们不保证你看准，但能快速把大多数含糊的故事筛出去。</p>
+  <div class="steps">
+    <div class="step-item"><div><h5>它靠什么赚钱？</h5><p>卖什么产品或服务、卖给谁、收多少钱、成本大头在哪。一句话说不清的生意，先打个问号。</p></div></div>
+    <div class="step-item"><div><h5>这门生意能挡住竞争吗？</h5><p>品牌、成本优势、网络效应、牌照与技术——别人想抢走它的客人，难不难？护城河宽的生意，蛋糕才保得住。</p></div></div>
+    <div class="step-item"><div><h5>赚到的钱落在哪？</h5><p>变成现金回到账上，还是变成一堆收不回的应收款、堆在仓库的存货？这个问题要翻报表才知道——下一节见。</p></div></div>
+  </div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「最近上新闻、涨幅大 = 好生意」。热度衡量的是注意力，不是赚钱能力。涨幅是市场情绪的输出，与三问的答案无关。真正该先问的是「它靠什么赚钱、谁在持续付钱」，而不是「最近谁涨得多」——用涨幅反推好坏，等于用体温计去量身高。</p>
+  </div>
+
+  <div class="quiz" data-quiz="ch7-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>用「商业模式三问」给公司做初筛，最应该先问的问题是？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="股价最近的表现是市场情绪的结果，拿它当起点等于用结论反推原因。"><span class="letter">A</span><span>它的股价最近涨得好不好</span></button>
+      <button class="qopt" data-correct="true" data-explain="先搞清楚「卖什么、卖给谁、收多少钱」——生意的本体。说不清这一问，后面全免谈。"><span class="letter">B</span><span>它靠什么产品或服务赚钱，谁在持续付钱</span></button>
+      <button class="qopt" data-correct="false" data-explain="市盈率是价格与盈利的比值，属于「贵不贵」的问题；连「是什么生意」都没弄清之前，谈估值为时过早。"><span class="letter">C</span><span>它的市盈率高不高</span></button>
+      <button class="qopt" data-correct="false" data-explain="新闻热度衡量注意力，不衡量赚钱能力，热度高低与商业模式好坏基本无关。"><span class="letter">D</span><span>董事长最近有没有上热搜</span></button>
+    </div>
+    <div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ================= 3 三张报表 ================= -->
+<section class="chapter-section" id="sec-3">
+  <h2>三张报表：每季度交一次的体检报告</h2>
+  <p>利润表回答「这段时间赚没赚钱」；资产负债表回答「家底厚不厚、欠了多少」；现金流量表回答「钱是不是真的到账了」。单看任何一张都可能被骗，三张对起来看，谎言就很难圆。下面是虚构教学公司「小慢科技」的迷你示例表，单位：万元。</p>
+
+  <div class="tabs" data-reveal>
+    <div class="tabbtns">
+      <button data-tab="t1">📋 利润表</button>
+      <button data-tab="t2">⚖️ 资产负债表</button>
+      <button data-tab="t3">💧 现金流量表</button>
+    </div>
+    <div class="tabpanel" data-panel="t1">
+      <div class="tablewrap"><table>
+        <thead><tr><th>项目</th><th>金额（万元）</th><th>怎么读</th></tr></thead>
+        <tbody>
+          <tr><td>营业收入</td><td>5,000</td><td>卖货收了 100%，先记在账上</td></tr>
+          <tr><td>营业成本</td><td>3,000</td><td>材料、制造等直接成本</td></tr>
+          <tr><td><b>毛利</b></td><td><b>2,000</b></td><td>毛利率 40%，产品有一定定价权</td></tr>
+          <tr><td>销售 + 管理 + 研发费用</td><td>1,200</td><td>占比 24%，看趋势是否失控</td></tr>
+          <tr><td><b>净利润</b></td><td><b>800</b></td><td>净利率 16%，利润表的最终答案</td></tr>
+        </tbody>
+      </table></div>
+      <p>先看两个比率，再看趋势：毛利率是否稳定，收入与利润是否同向增长。注意利润表是「观点」——权责发生制下，签了合同还没收到钱，也算收入。</p>
+    </div>
+    <div class="tabpanel" data-panel="t2">
+      <div class="tablewrap"><table>
+        <thead><tr><th>项目</th><th>金额（万元）</th><th>怎么读</th></tr></thead>
+        <tbody>
+          <tr><td>货币资金</td><td>1,200</td><td>手头现金，应急底气</td></tr>
+          <tr><td>应收账款</td><td>900</td><td>客户欠的钱，占收入 18%</td></tr>
+          <tr><td>存货</td><td>600</td><td>卖不掉就是负担</td></tr>
+          <tr><td>固定资产及其他资产</td><td>1,300</td><td>厂房、设备、无形资产</td></tr>
+          <tr><td><b>资产合计</b></td><td><b>4,000</b></td><td>左边 = 右边，永远成立</td></tr>
+          <tr><td>负债合计（借款 + 应付等）</td><td>2,200</td><td>负债率 55%，中性水平</td></tr>
+          <tr><td><b>所有者权益</b></td><td><b>1,800</b></td><td>4,000 − 2,200，真正属于股东的</td></tr>
+        </tbody>
+      </table></div>
+      <p>核心公式：<b>资产 = 负债 + 所有者权益</b>。重点看三处：负债率高低、应收账款占收入的比重、货币资金够不够覆盖短期借款。教学粗略参考：负债率明显高于同行业时要多问几句。</p>
+    </div>
+    <div class="tabpanel" data-panel="t3">
+      <div class="tablewrap"><table>
+        <thead><tr><th>项目</th><th>金额（万元）</th><th>怎么读</th></tr></thead>
+        <tbody>
+          <tr><td>经营活动现金流</td><td><b>+950</b></td><td>做生意实际收付的净现金，比净利润 800 更高，健康</td></tr>
+          <tr><td>投资活动现金流</td><td>−620</td><td>买设备、扩产能，成长要花钱</td></tr>
+          <tr><td>筹资活动现金流</td><td>−180</td><td>还借款、付股利</td></tr>
+          <tr><td><b>现金净增加</b></td><td><b>+150</b></td><td>三段相加，账上现金变多</td></tr>
+        </tbody>
+      </table></div>
+      <p>最有信息量的是第一行：经营现金流 950 对比净利润 800，比值大于 1 说明利润「有现金撑腰」。如果连续几年经营现金流远小于净利润，就要回头查应收和存货——利润可能只是纸面数字。</p>
+    </div>
+  </div>
+
+  <div class="callout info"><b>记住这句话：</b>利润是观点，现金是事实。利润表允许「合理估计」，现金流量表却很难化妆——所以老练的读者总是拿现金流量表去检验利润表。</div>
+</section>
+
+<!-- ================= 4 收入 vs 应收 ================= -->
+<section class="chapter-section" id="sec-4">
+  <h2>收入 vs 应收：增长里的水分</h2>
+  <p>收入增长当然是好事，但先问一句：<b>钱收回来了吗？</b>卖出 100 万的货、客户只打了一张欠条，利润表上记 100 万收入，钱包里一分没有。应收账款就是客户欠公司的钱。如果应收的增速长期远超收入增速，说明增长越来越靠「赊」——而赊出去的钱，有收不回的风险。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 2</span>
+    <svg viewBox="0 0 640 300" role="img" aria-label="收入与应收账款背离柱状图">
+      <rect x="60" y="12" width="12" height="12" rx="3" fill="var(--amber)"/><text x="78" y="22" fill="var(--muted)" font-size="12">营业收入</text>
+      <rect x="160" y="12" width="12" height="12" rx="3" fill="var(--coral)"/><text x="178" y="22" fill="var(--muted)" font-size="12">应收账款</text>
+      <line x1="50" y1="242" x2="610" y2="242" stroke="rgba(160,180,255,.3)"/>
+      <rect class="growbar" x="112" y="172" width="28" height="70" rx="5" fill="var(--amber)"/>
+      <rect class="growbar" x="144" y="208" width="28" height="34" rx="5" fill="var(--coral)" style="animation-delay:.15s"/>
+      <rect class="growbar" x="252" y="152" width="28" height="90" rx="5" fill="var(--amber)" style="animation-delay:.25s"/>
+      <rect class="growbar" x="284" y="194" width="28" height="48" rx="5" fill="var(--coral)" style="animation-delay:.4s"/>
+      <rect class="growbar" x="392" y="130" width="28" height="112" rx="5" fill="var(--amber)" style="animation-delay:.55s"/>
+      <rect class="growbar" x="424" y="170" width="28" height="72" rx="5" fill="var(--coral)" style="animation-delay:.7s"/>
+      <rect class="growbar" x="532" y="102" width="28" height="140" rx="5" fill="var(--amber)" style="animation-delay:.85s"/>
+      <rect class="growbar" x="564" y="114" width="28" height="128" rx="5" fill="var(--coral)" style="animation-delay:1s"/>
+      <text x="126" y="166" fill="var(--ink-soft)" font-size="11" text-anchor="middle">100</text>
+      <text x="158" y="202" fill="var(--ink-soft)" font-size="11" text-anchor="middle">20</text>
+      <text x="266" y="146" fill="var(--ink-soft)" font-size="11" text-anchor="middle">112</text>
+      <text x="298" y="188" fill="var(--ink-soft)" font-size="11" text-anchor="middle">28</text>
+      <text x="406" y="124" fill="var(--ink-soft)" font-size="11" text-anchor="middle">126</text>
+      <text x="438" y="164" fill="var(--ink-soft)" font-size="11" text-anchor="middle">40</text>
+      <text x="546" y="96" fill="var(--ink-soft)" font-size="11" text-anchor="middle">137</text>
+      <text x="578" y="108" fill="var(--ink-soft)" font-size="11" text-anchor="middle">43</text>
+      <text x="142" y="266" fill="rgba(160,180,255,.55)" font-size="11" text-anchor="middle">2021</text>
+      <text x="282" y="266" fill="rgba(160,180,255,.55)" font-size="11" text-anchor="middle">2022</text>
+      <text x="422" y="266" fill="rgba(160,180,255,.55)" font-size="11" text-anchor="middle">2023</text>
+      <text x="562" y="266" fill="rgba(160,180,255,.55)" font-size="11" text-anchor="middle">2024</text>
+      <path class="drawline d2" d="M470 60 C 510 55 545 48 585 40" fill="none" stroke="var(--coral)" stroke-width="2" opacity=".7"/>
+      <text x="468" y="44" fill="var(--coral)" font-size="12" font-weight="700">应收增速 ≫ 收入增速</text>
+      <text x="330" y="292" fill="var(--muted)" font-size="12" text-anchor="middle">虚构教学数据 · 单位：万元</text>
+    </svg>
+    <figcaption><b>背离警报</b>：三年里收入从 100 涨到 137，应收账款却从 20 涨到 43——每 1 元收入里「挂在别人账上」的钱，从 0.20 元升到 0.31 元。增长是真的，含金量在下降。</figcaption>
+  </div>
+
+  <div class="widget"><div class="widget-head"><span class="w-ico">🧾</span>
+    <div><h4>应收占比计算器</h4><p>应收账款 ÷ 营业收入：看看增长里有多少是「赊」出来的</p></div></div>
+    <p class="hint">拖动滑块试试。（虚构数字，教学演示，不构成任何建议；不同行业正常值差异很大，别只看这一个数。）</p>
+    <div class="slider-row"><div class="slider-label"><span>全年营业收入</span><output data-bind="rev" data-fmt="num">3,000</output></div>
+      <input type="range" data-var="rev" min="1000" max="10000" step="100" value="3000" aria-label="全年营业收入"></div>
+    <div class="slider-row"><div class="slider-label"><span>期末应收账款</span><output data-bind="rec" data-fmt="num">1,200</output></div>
+      <input type="range" data-var="rec" min="100" max="5000" step="50" value="1200" aria-label="期末应收账款"></div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">应收 ÷ 收入</span><span class="big" data-fx="{rec}/{rev}*100" data-fmt="pct1">—</span></div>
+      <div class="kv"><span class="rlabel">温度计读数</span><span id="ratioBadge" style="font:800 16px var(--sans);color:var(--mint)">—</span></div>
+      <div class="kv"><span class="rlabel">若按 45 天账期，应收大致上限</span><span class="big" data-fx="{rev}*45/365" data-fmt="num">—</span></div>
+    </div>
+  </div>
+
+  <div class="block deep"><span class="block-tag">进阶一步</span>
+    <p>盈利质量三连问：①净利润有没有现金支撑？（经营现金流 ÷ 净利润 ≥ 1 更好）②收入是不是应收堆出来的？（应收增速 vs 收入增速）③增长是不是靠不停砸钱买来的？（每年资本开支 vs 净利润）。三问都过关，盈利的「含金量」才算稳；三问全亮红灯，再动听的增长故事也要打折听。</p>
+  </div>
+</section>
+
+<!-- ================= 5 财务体检情景 ================= -->
+<section class="chapter-section" id="sec-5">
+  <h2>财务体检线索情景</h2>
+  <p>把线索拼起来看，比单看一个指标有用得多。下面这组线索来自一家虚构公司，请你当一回「财务体检医生」，找出最像红灯的那条。</p>
+  <div class="scenario" data-scenario-group>
+    <p class="sc-title">🏥 体检对象：小慢科技（虚构）</p>
+    <p class="sc-desc">线索：收入连续三年年增 28%；应收账款三年累计增长 85%；经营现金流连续三年低于净利润；毛利率稳定在 40%。哪条最值得亮红灯？</p>
+    <div class="sc-opts">
+      <button class="sc-opt" data-feedback="毛利率<b>稳定</b>其实是好信号，说明产品定价权没丢。真正的问题不在这里。">毛利率稳定在 40%</button>
+      <button class="sc-opt" data-feedback="✅ <b>正是它。</b>应收增速远超收入增速，而经营现金流连续低于净利润——两条线索互相印证：利润很可能停留在纸面。下一步去财报附注查：欠钱的是谁、账龄多长、坏账准备提了多少。单看任何一条都可以解释，两条叠在一起就很说明问题。">应收增速远超收入，且经营现金流连续低于净利润</button>
+      <button class="sc-opt" data-feedback="年增 28% 本身不算问题，关键是<b>增长的质量</b>。低增长的公司也可以很健康，高增长也可能是在赊销冲量。">收入增速 28% 太高，肯定有问题</button>
+      <button class="sc-opt" data-feedback="热搜与热度不是财务线索。体检要看报表的相互印证，而不是舆论的温度。">公司最近上过热搜</button>
+    </div>
+    <div class="sc-result" data-scenario-result></div>
+  </div>
+</section>
+
+<!-- ================= 6 股价=盈利×情绪 ================= -->
+<section class="chapter-section" id="sec-6">
+  <h2>股价 = 盈利 × 情绪</h2>
+  <p>把全部分析放回市场，只差一个直觉公式：<b>股价 ≈ 每股盈利（EPS）× 市盈率（PE）</b>。EPS 是公司的部分，按季度慢慢变；PE 是全体出价人情绪的部分，天天变。短期看，情绪把价格推来推去；长期看，价格终究要回到盈利这条「地心引力线」附近。格雷厄姆那句「市场短期是投票机，长期是称重机」，说的就是这件事。</p>
+
+  <div class="figure" data-reveal><span class="fig-badge">图 3</span>
+    <svg viewBox="0 0 640 280" role="img" aria-label="股价等于盈利乘以情绪示意图">
+      <rect class="growbar" x="66" y="196" width="140" height="18" rx="4" fill="var(--amber)" opacity=".55"/>
+      <rect class="growbar" x="66" y="174" width="140" height="18" rx="4" fill="var(--amber)" opacity=".7" style="animation-delay:.2s"/>
+      <rect class="growbar" x="66" y="152" width="140" height="18" rx="4" fill="var(--amber)" style="animation-delay:.4s"/>
+      <text x="136" y="238" fill="var(--amber)" font-size="13" font-weight="700" text-anchor="middle">盈利（地基）</text>
+      <text x="136" y="256" fill="var(--muted)" font-size="11" text-anchor="middle">一季一挪，慢慢长</text>
+      <text x="238" y="152" fill="var(--ink)" font-size="30" font-weight="800">×</text>
+      <g class="bob">
+        <ellipse cx="410" cy="84" rx="40" ry="48" fill="var(--coral)" opacity=".85"/>
+        <text x="410" y="90" fill="#0b1020" font-size="14" font-weight="800" text-anchor="middle">情绪</text>
+        <line x1="410" y1="132" x2="410" y2="196" stroke="rgba(233,237,251,.4)" stroke-width="2" stroke-dasharray="4 5"/>
+      </g>
+      <text x="410" y="238" fill="var(--coral)" font-size="13" font-weight="700" text-anchor="middle">PE（风）</text>
+      <text x="410" y="256" fill="var(--muted)" font-size="11" text-anchor="middle">天天变，把价格吹上吹下</text>
+      <path class="dashflow" d="M300 200 C 340 150 350 240 400 170 S 480 120 540 150" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="540" cy="150" r="5" fill="var(--blue)"/>
+      <text x="540" y="180" fill="var(--blue)" font-size="12" font-weight="700" text-anchor="middle">股价</text>
+    </svg>
+    <figcaption><b>直觉图</b>：盈利是地基，一季一挪；情绪是风，天天变。股价的短期波动大多来自风，长期的高度却由地基决定——所以「涨了」不一定是公司变好，「跌了」也不一定是变坏。</figcaption>
+  </div>
+
+  <div class="widget"><div class="widget-head"><span class="w-ico">🎈</span>
+    <div><h4>盈利不变，情绪能干什么？</h4><p>同一间公司，EPS 固定，只拖动 PE 滑块，看「价格」怎么飞</p></div></div>
+    <p class="hint">拖动滑块试试。（假设 EPS 与 PE 均为教学假设，不构成建议。）</p>
+    <div class="slider-row"><div class="slider-label"><span>每股盈利 EPS（元）</span><output data-bind="eps" data-fmt="num1">2.0</output></div>
+      <input type="range" data-var="eps" min="0.5" max="5" step="0.1" value="2" aria-label="每股盈利"></div>
+    <div class="slider-row"><div class="slider-label"><span>市场情绪 PE（倍）</span><output data-bind="pe" data-fmt="num">20</output></div>
+      <input type="range" data-var="pe" min="5" max="80" step="1" value="20" aria-label="市盈率"></div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">当前市场出价 = EPS × PE</span><span class="big" data-fx="{eps}*{pe}" data-fmt="x">—</span></div>
+      <div class="kv"><span class="rlabel">若情绪恐慌 PE = 8</span><span class="big" data-fx="{eps}*8" data-fmt="x">—</span></div>
+      <div class="kv"><span class="rlabel">若情绪亢奋 PE = 60</span><span class="big" data-fx="{eps}*60" data-fmt="x">—</span></div>
+    </div>
+  </div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「股价涨了，说明我分析对了；跌了，说明公司坏了。」用「盈利 × 情绪」把涨跌拆开：涨可能只是风大（PE 扩张），跌可能只是风停。分不清自己赚的是「盈利增长的钱」还是「情绪波动的钱」，就谈不上长期策略——这也是下一章估值课的入口。</p>
+  </div>
+
+  <div class="quiz" data-quiz="ch7-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>关于「股价 = 盈利 × 情绪」，下面哪种说法更接近事实？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="盈利只是公式的一半；PE（情绪）的短期波动常常比盈利变化剧烈得多。"><span class="letter">A</span><span>股价完全由公司盈利决定，情绪无关紧要</span></button>
+      <button class="qopt" data-correct="true" data-explain="盈利决定长期方向，情绪造成短期偏离——所以同一间公司能被反复标出天差地别的价格。"><span class="letter">B</span><span>盈利决定长期方向，情绪造成短期偏离</span></button>
+      <button class="qopt" data-correct="false" data-explain="情绪确实威力大，但长期看价格会向盈利回归；只跟着情绪走，等于把地基交给风。"><span class="letter">C</span><span>情绪决定一切，研究公司没有用</span></button>
+      <button class="qopt" data-correct="false" data-explain="PE 低可能是市场在给「盈利将变差」定价，也可能是价值陷阱；低 PE 本身不等于便宜。"><span class="letter">D</span><span>只要 PE 低，股票就一定便宜</span></button>
+    </div>
+    <div class="qfeedback"></div>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-card"><h5>股票 = 生意的一小块</h5><p>回报只有两个正经来源：分红拿现金，留存利润做大蛋糕。</p></div>
+    <div class="summary-card"><h5>三张报表各答一问</h5><p>赚没赚（利润表）、家底如何（资产负债表）、钱到账没（现金流量表）——对起来看才可信。</p></div>
+    <div class="summary-card"><h5>增长要看含金量</h5><p>应收增速远超收入、经营现金流持续低于净利润，是两条最经典的红灯。</p></div>
+    <div class="summary-card"><h5>股价 = 盈利 × 情绪</h5><p>盈利是地基，情绪是风。先分清自己赚的是哪部分钱。</p></div>
+  </div>
+</section>
+
+<section class="chapter-end">
+  <div class="end-note"><b>读完啦？</b>本章你学会了从「生意」的角度看股票：分蛋糕、三问、三张报表、拆穿水分、理解情绪定价。下一章我们去看金融世界的另一半——债券与利率，那把「地心引力」的尺子。</div>
+  <button class="btn primary" data-complete="7" data-next="ch08.html">标记本章完成 ✓</button>
+</section>
+<div class="pn-nav">
+  <a class="pn-card" href="ch06.html"><small>◀ PREV · 06</small><b>复利与定投</b></a>
+  <a class="pn-card next" href="ch08.html"><small>NEXT · 08 ▶</small><b>债券与利率</b></a>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel"><h4>本章目录</h4><nav class="toc-nav">
+    <a href="#sec-1"><i>01</i>股东就是分蛋糕的人</a>
+    <a href="#sec-2"><i>02</i>商业模式三问</a>
+    <a href="#sec-3"><i>03</i>三张报表：体检报告</a>
+    <a href="#sec-4"><i>04</i>收入 vs 应收：水分</a>
+    <a href="#sec-5"><i>05</i>财务体检线索情景</a>
+    <a href="#sec-6"><i>06</i>股价 = 盈利 × 情绪</a>
+  </nav></div>
+  <div class="toc-panel"><h4>学习进度</h4><div class="pbar"><i data-progressbar></i></div><p class="ptext">已完成 <b data-progress></b> 章 / 共 12 章</p></div>
+  <div class="toc-panel"><h4>课程导航</h4><nav class="toc-nav">
+    <a href="ch06.html"><i>◀</i>上一课：复利与定投</a>
+    <a href="ch08.html"><i>▶</i>下一课：债券与利率</a>
+  </nav></div>
+</aside>
+</div>
+
+<footer class="footer wrap frow">
+  <div class="fbrand"><span class="brandmark">慢</span>慢慢投资 · INVEST ACADEMY V2</div>
+  <div class="small">第 7 章 · 股票分析 · 所有数字均为教学示例</div>
+</footer>
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何证券、基金或买卖时点，不承诺收益。示例数字均为教学假设，请以所在地正式文件与合资格专业人士意见为准。</div>
+</main>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+<script>
+/* 页面自定义：应收占比「温度计」变色 */
+(() => {
+  'use strict';
+  const badge = document.getElementById('ratioBadge');
+  const revIn = document.querySelector('[data-var="rev"]');
+  const recIn = document.querySelector('[data-var="rec"]');
+  const paint = () => {
+    if (!badge || !revIn || !recIn) return;
+    const r = (+recIn.value) / (+revIn.value) * 100;
+    const [color, text] = r > 40 ? ['var(--coral)', '红灯 · 认真查附注']
+      : r > 20 ? ['var(--amber)', '黄灯 · 值得留意'] : ['var(--mint)', '绿灯 · 相对稳健'];
+    badge.textContent = text;
+    badge.style.color = color;
+  };
+  window.APP.onVar(name => { if (name === 'rev' || name === 'rec') paint(); });
+  paint();
+})();
+</script>
+</body></html>

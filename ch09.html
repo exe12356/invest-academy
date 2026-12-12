@@ -1,0 +1,256 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 9 章｜基金与 ETF · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="coral" data-chapter="9">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg><b><i>已完成</i><span data-ring-text>0%</span></b></div>
+  </div>
+</div></header>
+<main>
+<!-- ============ HERO ============ -->
+<section class="chapter-hero"><div class="wrap">
+  <div class="breadcrumbs"><a href="index.html">首页</a> / 第 9 章</div>
+  <div class="cnum-big">09</div>
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <span class="eyebrow">CHAPTER 09 · FUNDS & ETF</span>
+  <h1>拼车去目的地：<span class="gradtext">基金到底载着什么？</span></h1>
+  <p class="lead">基金是「凑钱拼车」：你不必亲自开每一家公司，但要看清这辆车往哪开、油钱谁出、司机按什么规则开。这一章拆开主动与指数、费用与跟踪差异。</p>
+  <div class="goal-box"><b>本章你将学会</b>
+    <ul>
+      <li>净值与 ETF 市价的区别，折溢价怎么读</li>
+      <li>主动 vs 指数：成本与透明度的取舍</li>
+      <li>算一笔账：费率 1% 与 0.1% 三十年差多少</li>
+      <li>产品文件阅读清单：八项逐一核对</li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ============ SEC 1 拼车模型 ============ -->
+<section class="chapter-section" id="sec-1">
+  <h2>拼车模型：你买的是份额，不是标的本身</h2>
+  <p>把钱交给基金公司，换回「份额」；基金拿着大家的钱去买一篮子底层资产；你的盈亏完全来自<b>底层资产的表现，再减去各种费用</b>。基金自己不承诺收益——它是结构，不是承诺。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 拼车路线</span>
+    <svg viewBox="0 0 620 300" role="img" aria-label="基金拼车示意：多个投资者合乘一辆车到达底层资产">
+      <g class="fadein-el">
+        <circle cx="70" cy="60" r="14" fill="var(--blue)"/><text x="70" y="94" fill="var(--muted)" font-size="10.5" text-anchor="middle">你 ¥1,000</text>
+        <circle cx="70" cy="150" r="14" fill="var(--cyan)"/><text x="70" y="184" fill="var(--muted)" font-size="10.5" text-anchor="middle">张三 ¥2,000</text>
+        <circle cx="70" cy="240" r="14" fill="var(--violet)"/><text x="70" y="274" fill="var(--muted)" font-size="10.5" text-anchor="middle">李四 ¥800</text>
+      </g>
+      <path class="dashflow" d="M100 60 L200 120 M100 150 L200 140 M100 240 L200 165" stroke="var(--line-strong)" stroke-width="2.5" fill="none"/>
+      <g class="fadein-el f2">
+        <rect x="200" y="115" width="170" height="70" rx="16" fill="rgba(255,107,129,.12)" stroke="var(--coral)" stroke-width="2"/>
+        <text x="285" y="145" fill="var(--ink)" font-size="14" font-weight="800" text-anchor="middle">基金（拼车）</text>
+        <text x="285" y="168" fill="var(--muted)" font-size="11" text-anchor="middle">净值 = 车内总资产 ÷ 份额数</text>
+      </g>
+      <path class="dashflow" d="M370 150 L450 150" stroke="var(--coral)" stroke-width="4"/>
+      <g class="fadein-el f3">
+        <rect x="450" y="90" width="130" height="46" rx="10" fill="rgba(108,140,255,.1)" stroke="var(--blue)"/><text x="515" y="118" fill="var(--ink-soft)" font-size="12" text-anchor="middle">股票 A/B/C…</text>
+        <rect x="450" y="146" width="130" height="46" rx="10" fill="rgba(45,214,168,.1)" stroke="var(--mint)"/><text x="515" y="174" fill="var(--ink-soft)" font-size="12" text-anchor="middle">债券 X/Y…</text>
+        <rect x="450" y="202" width="130" height="46" rx="10" fill="rgba(255,180,84,.1)" stroke="var(--amber)"/><text x="515" y="230" fill="var(--ink-soft)" font-size="12" text-anchor="middle">其他底层资产</text>
+      </g>
+      <text x="285" y="255" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">⚠ 车费（管理费）从车里扣，年年都收</text>
+    </svg>
+    <figcaption>司机不会为车祸赔你的本金——<b>底层风险由乘客自担</b>，这正是第 4 章「基金 ≠ 分散保险」的原因。</figcaption>
+  </figure>
+
+  <div class="block analogy"><span class="block-tag">类比</span><p>场外基金像订整车的票：每天收盘后按「人均车费」（净值）统一结算。ETF 像 OCR 的拼车软件：车还在路上跑，站台上已可以按「实时拼车价」转手座位——价格偶尔偏离车内价值，这就是折溢价。</p></div>
+</section>
+
+<!-- ============ SEC 2 主动 vs 指数 ============ -->
+<section class="chapter-section" id="sec-2">
+  <h2>主动 vs 指数：两种开车哲学</h2>
+  <div class="tabs">
+    <div class="tabbtns"><button data-tab="m1">🧭 主动基金</button><button data-tab="m2">📌 指数基金</button><button data-tab="m3">⚖️ 怎么选</button></div>
+    <div class="tabpanel" data-panel="m1"><div class="card">
+      <h3>主动：请最好的司机超车</h3>
+      <p>基金经理凭研究与判断买卖，目标是<b>跑赢基准</b>。代价：更高的管理费、更高的换手、业绩依赖「这个司机」是否持续靠谱。</p>
+      <ul>
+        <li><b>看点</b>：超额收益来自哪里？是能力还是风格？换过基金经理吗？</li>
+        <li><b>风险</b>：多数主动基金长期跑输自己的低费率基准；历史排名几乎不预测未来。</li>
+      </ul>
+    </div></div>
+    <div class="tabpanel" data-panel="m2"><div class="card">
+      <h3>指数：跟着车队走</h3>
+      <p>不选司机，直接复制一个编制好的指数：规则透明、换手低、费率低。你放弃超车的幻想，换来<b>确定的市场平均 + 极低的摩擦成本</b>。</p>
+      <ul>
+        <li><b>看点</b>：指数怎么编制？市值加权还是等权？覆盖哪些行业与地区？</li>
+        <li><b>风险</b>：指数集中也要照单全收（第 5 章集中度）；跟踪有误差；估值高低它照买。</li>
+      </ul>
+    </div></div>
+    <div class="tabpanel" data-panel="m3"><div class="card">
+      <h3>务实的比较框架</h3>
+      <div class="tablewrap" style="margin:12px 0 0"><table>
+        <thead><tr><th>维度</th><th>主动</th><th>指数</th></tr></thead>
+        <tbody>
+          <tr><td>费用</td><td>高（研究+换手）</td><td>低（机械复制）</td></tr>
+          <tr><td>透明度</td><td>季报披露，中间有盲区</td><td>规则公开，持仓可推算</td></tr>
+          <tr><td>对人的依赖</td><td>高（换人=换产品）</td><td>低（规则>明星）</td></tr>
+          <tr><td>长期胜率逻辑</td><td>少数人跑赢</td><td>拿到平均、成本可控</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">两者不互斥：核心用指数打底，卫星小仓位给主动——比例写进你的 IPS（第 12 章）。</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ SEC 3 费用小偷 ============ -->
+<section class="chapter-section" id="sec-3">
+  <h2>费用小偷：每年咬一口，三十年吃掉一辆车</h2>
+  <p>费率 1% 和 0.1% 听起来只差 0.9 个点？把时间拉长到 30 年，这就是一辆车的钱。别用年度视角看费用，要用<b>复利视角</b>。</p>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🍪</span><div><h4>费用小偷计算器</h4><p>¥100,000 一次性投入 · 假设毛回报 6% · 30 年（教学假设）</p></div></div>
+    <div class="slider-row">
+      <div class="slider-label"><span>年费率（管理+托管等合计）</span><output data-bind="fee" data-fmt="pct1">1.0%</output></div>
+      <input type="range" data-var="fee" min="0" max="2" step="0.05" value="1" aria-label="年费率">
+    </div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">零费用终值</span><span class="big" data-fx="100000*Math.pow(1.06,30)" data-fmt="money">¥574,349</span></div>
+      <div class="kv"><span class="rlabel">扣费后终值</span><span class="big" data-fx="100000*Math.pow(1+0.06-{fee}/100,30)" data-fmt="money">¥321,000</span></div>
+      <div class="kv"><span class="rlabel">小偷吃掉</span><span class="big" data-fx="100000*Math.pow(1.06,30)-100000*Math.pow(1+0.06-{fee}/100,30)" data-fmt="money">¥253,000</span></div>
+    </div>
+    <figure class="figure" style="margin:18px 0 0">
+      <span class="fig-badge">图解 · 被咬掉的蛋糕</span>
+      <svg viewBox="0 0 620 180" role="img" aria-label="费用逐年咬掉蛋糕的示意">
+        <path class="fadein-el" d="M60 150 A75 75 0 1 1 205 150 Z" fill="rgba(45,214,168,.15)" stroke="var(--mint)" stroke-width="2"/>
+        <text x="132" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 1 年：缺口很小</text>
+        <path class="fadein-el f2" d="M280 150 A75 75 0 1 1 425 150 L370 92 A38 38 0 1 0 335 92 Z" fill="rgba(255,180,84,.15)" stroke="var(--amber)" stroke-width="2"/>
+        <text x="352" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 15 年：半块没了</text>
+        <path class="fadein-el f3" d="M500 150 A75 75 0 0 1 575 75 L537 112 A38 38 0 0 0 500 112 Z" fill="rgba(255,107,129,.15)" stroke="var(--coral)" stroke-width="2"/>
+        <text x="540" y="175" fill="var(--muted)" font-size="11" text-anchor="middle">第 30 年：只剩一角</text>
+      </svg>
+      <figcaption>示意图：高费率下，<b>回报的复利被费用同步复利地偷走</b>——拖动上面的滑块感受数量级。</figcaption>
+    </figure>
+  </div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「贵=好，专业的事贵一点应该」。研究的主流结论恰恰相反：<b>费率是少数能稳定预测基金未来相对表现的变量之一</b>——便宜的基金组合长期更常赢，因为赢在确定性，而非运气。</p>
+  </div>
+</section>
+
+<!-- ============ SEC 4 折溢价与跟踪差异 ============ -->
+<section class="chapter-section" id="sec-4">
+  <h2>两个「温差」：折溢价 与 跟踪差异</h2>
+  <p>ETF 有两个温度计：一个是<b>市价 vs 净值</b>（日内买卖贵不贵），一个是<b>基金 vs 基准</b>（长期跑得像不像）。温度异常，都别急着下单。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 折溢价温度计</span>
+    <svg viewBox="0 0 620 240" role="img" aria-label="折溢价温度计：溢价与折价区间">
+      <rect x="270" y="30" width="80" height="180" rx="14" fill="rgba(160,180,255,.08)" stroke="var(--line-strong)"/>
+      <line x1="310" y1="120" x2="310" y2="210" stroke="var(--ink-soft)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="310" cy="212" r="14" fill="var(--ink-soft)"/>
+      <g class="fadein-el"><rect x="284" y="52" width="52" height="34" rx="8" fill="var(--coral)" opacity=".85"/><text x="310" y="45" fill="var(--coral)" font-size="12" font-weight="700" text-anchor="middle">溢价区</text><text x="310" y="74" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">+2%</text></g>
+      <g class="fadein-el f2"><rect x="284" y="150" width="52" height="34" rx="8" fill="var(--mint)" opacity=".8"/><text x="310" y="208" fill="var(--mint)" font-size="12" font-weight="700" text-anchor="middle">折价区</text><text x="310" y="172" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">−2%</text></g>
+      <g class="fadein-el f3"><text x="430" y="80" fill="var(--ink-soft)" font-size="12.5">市价 &gt; 净值 = 溢价：等于加价买同样的货</text><text x="430" y="130" fill="var(--ink-soft)" font-size="12.5">市价 &lt; 净值 = 折价：等于打折捡货（可能有因）</text><text x="430" y="180" fill="var(--muted)" font-size="11.5">底层休市、跨时区、情绪激动时温差常变大</text></g>
+    </svg>
+    <figcaption>买入前看一眼 IOPV（参考净值）：<b>溢价 3% 买入，开局就背着 3% 的逆风</b>。</figcaption>
+  </figure>
+
+  <p><b>跟踪差异</b>是长期账：某段时间基金回报与基准回报的差。来源包括费率、抽样复制、现金拖累、税费与交易成本。看产品时，把「跟踪差异方向」和「费率」放在一起读：费率低 + 贴得紧，才说明车开得规矩。</p>
+
+  <div class="quiz" data-quiz="ch9-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>某 ETF 底层净值 ¥2.00，你看到市价 ¥2.06 且成交活跃。此刻买入相当于——</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="成交活跃≠价格合理。活跃只说明有人交易，不说明溢价会消失。"><span class="letter">A</span><span>正常价买入，活跃说明定价公允</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。溢价 3% 买入同样的篮子，即使净值原地不动，价格也要先「消化」这 3% 溢价。"><span class="letter">B</span><span>加价 3% 买同样的货，开局背逆风</span></button>
+      <button class="qopt" data-correct="false" data-explain="申购赎回机制属于场外份额；在二级市场按市价成交，价差就是你的成本。"><span class="letter">C</span><span>净值会立刻涨到 2.06，不算吃亏</span></button>
+      <button class="qopt" data-correct="false" data-explain="方向反了：市价高于净值是溢价不是折价。"><span class="letter">D</span><span>打折买入，是好事</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+
+  <div class="quiz" data-quiz="ch9-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>在两个指数基金之间二选一，下列哪条信息<b>相对最可靠</b>？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="过去一年的排名噪声极大，几乎不预测未来（第 11 章「近因偏差」）。"><span class="letter">A</span><span>过去一年它比同类多涨了 8%</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。费率是确定性变量：每年确定性多扣的钱，几乎必然拖低长期结果。"><span class="letter">B</span><span>A 的费率比 B 低 0.5%，跟踪也紧</span></button>
+      <button class="qopt" data-correct="false" data-explain="名字常营销化（第 4 章拆名）；「全球」二字不告诉你权重与集中度。"><span class="letter">C</span><span>名字里有「全球」，说明足够分散</span></button>
+      <button class="qopt" data-correct="false" data-explain="讨论区热度衡量注意力，不衡量产品品质；热度高反而要防从众。"><span class="letter">D</span><span>讨论区里大家都在夸它</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 5 阅读清单 ============ -->
+<section class="chapter-section" id="sec-5">
+  <h2>产品文件阅读清单：八项逐一核对</h2>
+  <p>买之前花 20 分钟核对这 8 项，能挡掉绝大多数「意外」。勾选保存在本机。</p>
+  <div class="checklist">
+    <label class="check-item"><input type="checkbox" data-check="f9-1"><span>投资目标与跟踪的指数名称、编制规则</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-2"><span>前十大持仓、行业/地区/币种分布</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-3"><span>单一发行人集中度上限</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-4"><span>是否用衍生品、杠杆、证券借贷等复杂结构</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-5"><span>管理费+托管费合计，以及其他一次性费用</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-6"><span>历史跟踪差异的方向与大小</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-7"><span>申赎/交易机制、估值时点、最小份额</span></label>
+    <label class="check-item"><input type="checkbox" data-check="f9-8"><span>主要风险揭示与清盘条款</span></label>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-card"><h5>份额≠标的</h5><p>你的盈亏=底层表现−费用。基金是结构不是承诺，车费年年从车里扣。</p></div>
+    <div class="summary-card"><h5>费率是确定性</h5><p>排名是运气，费率是数学。30 年 1% 的差距约等于一辆车的钱。</p></div>
+    <div class="summary-card"><h5>两个温度计</h5><p>ETF 看「市价 vs 净值」防溢价接盘；看「基金 vs 基准」查跑偏程度。</p></div>
+    <div class="summary-card"><h5>清单先于下单</h5><p>八项核对 20 分钟，挡掉绝大多数意外。看不懂的条款=先别买。</p></div>
+  </div>
+</section>
+
+<div class="chapter-end">
+  <div>
+    <div class="kicker">CHAPTER 09 DONE</div>
+    <h3 style="font:600 22px var(--serif)">会读车票了，接下来学给「车」定价。</h3>
+    <p class="end-note">估值入门——价格是别人的成交，价值是你的假设。PE、DCF 与安全边际。</p>
+    <button class="btn primary" data-complete="9" data-next="ch10.html">标记第 9 章完成</button>
+  </div>
+  <div class="pn-nav">
+    <a class="pn-card" href="ch08.html"><small>← PREV</small><b>第 8 章 · 债券与利率</b></a>
+    <a class="pn-card next" href="ch10.html"><small>NEXT →</small><b>第 10 章 · 估值入门</b></a>
+  </div>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel">
+    <h4>本页目录</h4>
+    <nav class="toc-nav">
+      <a href="#sec-1"><i>01</i>拼车模型</a>
+      <a href="#sec-2"><i>02</i>主动 vs 指数</a>
+      <a href="#sec-3"><i>03</i>费用小偷</a>
+      <a href="#sec-4"><i>04</i>折溢价与跟踪</a>
+      <a href="#sec-5"><i>05</i>阅读清单与小结</a>
+    </nav>
+  </div>
+  <div class="toc-panel">
+    <h4>课程进度</h4>
+    <div class="pbar"><i data-progressbar></i></div>
+    <p class="ptext">已完成 <b data-progress>0 / 12</b> 章</p>
+  </div>
+  <div class="toc-panel">
+    <h4>快速跳转</h4>
+    <nav class="toc-nav">
+      <a href="ch08.html"><i>08</i>上一课 · 债券与利率</a>
+      <a href="ch10.html"><i>10</i>下一课 · 估值入门</a>
+    </nav>
+  </div>
+</aside>
+</div>
+
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何基金、ETF 或买卖时点，不承诺收益。费率与跟踪差异演算均为教学假设，产品信息以正式法律文件为准。</div>
+</main>
+<footer class="footer"><div class="wrap frow">
+  <span class="fbrand"><span class="brandmark" style="width:30px;height:30px;font-size:14px;border-radius:9px">慢</span>慢慢投资 v2 · 第 9 章</span>
+  <span>进度保存在本机浏览器</span>
+  <a href="index.html">回课程地图 →</a>
+</div></footer>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

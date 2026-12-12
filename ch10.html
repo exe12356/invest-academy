@@ -1,0 +1,243 @@
+<!doctype html><html lang="zh-CN" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 10 章｜估值入门 · 慢慢投资 v2</title><link rel="stylesheet" href="styles.css"></head>
+<body data-accent="violet" data-chapter="10">
+<header class="topbar"><div class="wrap topinner">
+  <a class="brand" href="index.html"><span class="brandmark">慢</span><span>慢慢投资<small>INVEST ACADEMY · V2</small></span></a>
+  <nav class="mainnav"><a href="index.html">课程地图</a><a href="practice.html">练习场</a></nav>
+  <div class="topbar-right">
+    <nav class="rail">
+      <a data-n="1" href="ch01.html">01</a><a data-n="2" href="ch02.html">02</a><a data-n="3" href="ch03.html">03</a><a data-n="4" href="ch04.html">04</a><a data-n="5" href="ch05.html">05</a><a data-n="6" href="ch06.html">06</a><a data-n="7" href="ch07.html">07</a><a data-n="8" href="ch08.html">08</a><a data-n="9" href="ch09.html">09</a><a data-n="10" href="ch10.html">10</a><a data-n="11" href="ch11.html">11</a><a data-n="12" href="ch12.html">12</a>
+    </nav>
+    <button class="theme-toggle" data-theme-toggle aria-label="切换主题">🌙</button>
+    <div class="ring" title="学习进度"><svg viewBox="0 0 44 44"><circle class="track" cx="22" cy="22" r="20"/><circle class="fill" data-ring cx="22" cy="22" r="20"/></svg><b><i>已完成</i><span data-ring-text>0%</span></b></div>
+  </div>
+</div></header>
+<main>
+<!-- ============ HERO ============ -->
+<section class="chapter-hero"><div class="wrap">
+  <div class="breadcrumbs"><a href="index.html">首页</a> / 第 10 章</div>
+  <div class="cnum-big">10</div>
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <span class="eyebrow">CHAPTER 10 · VALUATION BASICS</span>
+  <h1>价格是别人的成交，<span class="gradtext">价值是你的假设。</span></h1>
+  <p class="lead">估值不是算命，而是把「我认为它值多少」拆成看得见的假设：盈利多少、增长多快、要求的回报多高。本章只求建立直觉：PE 探针与 DCF 打折器。</p>
+  <div class="goal-box"><b>本章你将学会</b>
+    <ul>
+      <li>价格与价值的区别，为什么需要天平思维</li>
+      <li>PE 的两面性：便宜与贵的两种解读</li>
+      <li>DCF 直觉：未来的钱为什么要打折</li>
+      <li>「好公司 ≠ 好股票」与安全边际</li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="wrap pagebody">
+<article class="article">
+
+<!-- ============ SEC 1 价格 vs 价值 ============ -->
+<section class="chapter-section" id="sec-1">
+  <h2>先摆好天平：两个不同的数字</h2>
+  <p><b>价格</b>是最新一笔成交——它属于市场，每秒都在变；<b>价值</b>是你基于假设算出的「它到底值多少」——它属于你，随你的研究而变。投资回报很大程度上取决于：你在天平向哪边倾斜时按下买入键。</p>
+
+  <figure class="figure">
+    <span class="fig-badge">图解 · 估值天平</span>
+    <svg viewBox="0 0 620 300" role="img" aria-label="估值天平：市场成交价与你的假设价值比较">
+      <path class="drawline" d="M120 120 L500 120" stroke="var(--line-strong)" stroke-width="4" transform="rotate(-4 310 120)"/>
+      <path class="drawline d2" d="M310 118 L310 190" stroke="var(--line-strong)" stroke-width="6"/>
+      <path d="M270 210 L350 210 L310 250 Z" fill="var(--violet)" opacity=".85"/>
+      <g class="fadein-el">
+        <circle cx="130" cy="155" r="30" fill="rgba(108,140,255,.15)" stroke="var(--blue)" stroke-width="2"/>
+        <text x="130" y="150" fill="var(--ink-soft)" font-size="11" text-anchor="middle">市场报价</text>
+        <text x="130" y="166" fill="var(--blue)" font-size="13" font-weight="800" text-anchor="middle">¥128</text>
+      </g>
+      <g class="fadein-el f2">
+        <circle cx="490" cy="108" r="30" fill="rgba(45,214,168,.15)" stroke="var(--mint)" stroke-width="2"/>
+        <text x="490" y="103" fill="var(--ink-soft)" font-size="11" text-anchor="middle">你的估值</text>
+        <text x="490" y="119" fill="var(--mint)" font-size="13" font-weight="800" text-anchor="middle">¥95±?</text>
+      </g>
+      <text x="310" y="285" fill="var(--muted)" font-size="12" text-anchor="middle">注意「±」：你的估值永远是区间，不是刻度</text>
+      <text x="310" y="62" fill="var(--violet)" font-size="12.5" font-weight="700" text-anchor="middle">天平倾斜的方向，就是你的安全边际</text>
+    </svg>
+    <figcaption>价值侧永远带着误差棒——<b>承认不确定，本身就是估值的第一课</b>。</figcaption>
+  </figure>
+
+  <div class="block analogy"><span class="block-tag">类比</span><p>价格像二手市场的成交记录：今天有人 ¥128 收走，明天可能 ¥100 无人问津——<b>货没变，变的是买家的情绪和预算</b>。你的功课是给「货」本身估价。</p></div>
+</section>
+
+<!-- ============ SEC 2 PE 探针 ============ -->
+<section class="chapter-section" id="sec-2">
+  <h2>PE 探针：最常用的温度计，也最常被误读</h2>
+  <p>市盈率 PE = 价格 ÷ 每年盈利，含义是「按现在的盈利水平，几年回本」。它快，但它只回答「贵不贵」，不回答「好不好」。</p>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🔭</span><div><h4>PE 探针</h4><p>假设公司每年盈利固定 ¥10 亿，拖动市场愿意给它多少价格</p></div></div>
+    <div class="slider-row">
+      <div class="slider-label"><span>市场价格（对应市值）</span><output data-bind="price" data-fmt="money">¥1,000,000</output></div>
+      <input type="range" data-var="price" min="40" max="300" step="5" value="100" aria-label="价格倍数">
+    </div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">年盈利（固定）</span><span class="big">¥10</span></div>
+      <div class="kv"><span class="rlabel">市盈率 PE</span><span class="big" data-fx="{price}/10" data-fmt="num1">10.0</span></div>
+      <div class="kv"><span class="rlabel">回本年限（盈利不变）</span><span class="big" data-fx="{price}/10" data-fmt="num1">10.0</span> <span class="small">年</span></div>
+    </div>
+    <div class="callout info" id="peCallout" style="margin-bottom:0"><b>解读</b>：PE 处于中性区间。</div>
+  </div>
+
+  <div class="block misconception"><span class="block-tag">常见误区</span>
+    <p>「PE 低=便宜，买；PE 高=贵，跑」。错在两处：① 低 PE 可能是「盈利将下滑」的定价（价值陷阱）；② 高 PE 可能只是「高增长预期」的合理定价。PE 必须<b>配合盈利趋势与行业语境</b>读，单独使用会系统性买错。</p>
+  </div>
+</section>
+
+<!-- ============ SEC 3 DCF 直觉 ============ -->
+<section class="chapter-section" id="sec-3">
+  <h2>DCF 打折器：未来的钱，今天值多少</h2>
+  <p>现金流折现（DCF）的直觉只有一句话：<b>未来的钱要打折才能换算到今天</b>——越远折扣越狠，要求的回报越高折扣越狠。整个模型，就是把未来每一笔现金流打折后加总。</p>
+
+  <div class="widget">
+    <div class="widget-head"><span class="w-ico">🎟️</span><div><h4>DCF 打折器</h4><p>一张 5 年后兑付 ¥10,000 的「未来钱」，今天值多少</p></div></div>
+    <div class="slider-row">
+      <div class="slider-label"><span>要求的年回报（折现率）</span><output data-bind="rate" data-fmt="pct0">8%</output></div>
+      <input type="range" data-var="rate" min="2" max="15" step="1" value="8" aria-label="折现率">
+    </div>
+    <div class="result-panel">
+      <div class="kv"><span class="rlabel">5 年后的钱</span><span class="big">¥10,000</span></div>
+      <div class="kv"><span class="rlabel">今天的现值</span><span class="big" data-fx="10000/Math.pow(1+{rate}/100,5)" data-fmt="money">¥6,830</span></div>
+      <div class="kv"><span class="rlabel">折扣力度</span><span class="big" data-fx="100-100/Math.pow(1+{rate}/100,5)" data-fmt="pct1">31.7%</span></div>
+    </div>
+    <figure class="figure" style="margin:18px 0 0">
+      <span class="fig-badge">图解 · 距离越远，折扣越深</span>
+      <svg viewBox="0 0 620 220" role="img" aria-label="不同年份与折现率下现值衰减示意">
+        <line x1="60" y1="180" x2="580" y2="180" stroke="var(--line-strong)" stroke-width="2"/>
+        <path class="drawline" d="M60 40 C180 95 320 140 560 165" fill="none" stroke="var(--violet)" stroke-width="3.5" stroke-linecap="round"/>
+        <g class="fadein-el"><circle cx="60" cy="40" r="6" fill="var(--violet)"/><text x="60" y="26" fill="var(--ink-soft)" font-size="11" text-anchor="middle">今天 ¥10,000</text></g>
+        <g class="fadein-el f2"><circle cx="300" cy="120" r="6" fill="var(--amber)"/><text x="300" y="106" fill="var(--ink-soft)" font-size="11" text-anchor="middle">5 年后 ≈ ¥6,800</text></g>
+        <g class="fadein-el f3"><circle cx="560" cy="165" r="6" fill="var(--coral)"/><text x="540" y="152" fill="var(--ink-soft)" font-size="11" text-anchor="middle">20 年后 ≈ ¥2,100</text></g>
+        <text x="320" y="205" fill="var(--muted)" font-size="11.5" text-anchor="middle">8% 折现率下的衰减曲线（教学示意）：不确定性是有价格的</text>
+      </svg>
+      <figcaption>折现率调到 15% 再试试：<b>同一家公司，假设一改，估值立刻改写</b>——所以估值永远输出区间。</figcaption>
+    </figure>
+  </div>
+
+  <div class="quiz" data-quiz="ch10-q1"><span class="q-tag">随堂测验 1</span>
+    <h4>某公司连年盈利稳定，市场 PE 只有 6 倍（同行普遍 15 倍）。以下哪种处理最严谨？</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="false" data-explain="先问「为什么低」再谈「划不划算」——低 PE 常是市场在为某些坏消息定价。"><span class="letter">A</span><span>明显便宜，重仓买入</span></button>
+      <button class="qopt" data-correct="true" data-explain="对。先查差异原因：盈利是否见顶？行业是否被替代？财务是否注水？低 PE 可能是黄金，也可能是陷阱。"><span class="letter">B</span><span>先查低 PE 的原因：盈利趋势、行业前景、报表质量</span></button>
+      <button class="qopt" data-correct="false" data-explain="「同行 15 倍」本身可能是泡沫；锚定同行正是第 11 章要讲的锚定偏差。"><span class="letter">C</span><span>和同行比太便宜，直接买是安全边际</span></button>
+      <button class="qopt" data-correct="false" data-explain="PE 高低与公司治理没有必然联系；这条理由与估值无关。"><span class="letter">D</span><span>PE 低说明公司治理差，绝不碰</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 4 好公司≠好股票 ============ -->
+<section class="chapter-section" id="sec-4">
+  <h2>好公司 ≠ 好股票：价格里已经装着预期</h2>
+  <p>市场价格不是一个数字，而是<b>一揽子预期的打包价</b>。当所有人都确信它伟大时，价格里已经塞满了「伟大」——这时哪怕公司确实伟大，只要略低于「塞进去的伟大」，股价照样跌。</p>
+
+  <div class="scenario" data-scenario-group>
+    <div class="sc-title">🎭 情景：完美公司的悖论</div>
+    <p class="sc-desc">明星公司 A，过去 5 年营收年增 40%，市值隐含未来 5 年继续年增 35% 的预期。今晚财报：营收增长 30%——绝对数字依然亮眼。</p>
+    <div class="sc-opts">
+      <button class="sc-opt" data-feedback="绝对增速 30% 依然优秀，但低于价格里打包的 35% 预期。「预期差」是短期股价的主导演，这不否认公司优秀，只说明价格贵了。">A · 增长 30% 依然优秀，明天应该涨</button>
+      <button class="sc-opt" data-feedback="✓ 正确直觉。股价 = 企业基本面 × 市场预期。基本面没坏，但「预期差」为负时，价格照样回撤——这就是「好公司 ≠ 好股票」。">B · 可能大跌：30% &lt; 打包进价格的 35%</button>
+      <button class="sc-opt" data-feedback="短期看预期差，长期看基本面兑现。若公司长期兑现增长，当初的下跌可能只是消化预期——结论取决于你站的时间尺度与买入价格。">C · 从此永远不碰这家公司</button>
+    </div>
+    <div class="sc-result" data-scenario-result>选一个选项看反馈。</div>
+  </div>
+
+  <div class="block example"><span class="block-tag">算给你看</span>
+    <p>价格 ¥100，盈利 ¥4，PE=25。若盈利涨到 ¥6（+50%），价格不动，PE 变 16.7——「越涨越便宜」；若价格先涨到 ¥150（+50%），盈利 ¥4 不变，PE 变 37.5——「越涨越贵」。<b>同样+50%，一个在创造安全边际，一个在消耗它</b>。</p>
+  </div>
+
+  <div class="block deep"><span class="block-tag">进阶一步 · 安全边际</span>
+    <p>格雷厄姆的 insurance：只在「你的估值区间下限」与「市场价格」之间留出足够落差时才出手。它不提高收益上限，<b>降低「假设错了」的伤害</b>——因为你第 3 章已经学过：跌得越深，回本越难。</p>
+  </div>
+
+  <div class="quiz" data-quiz="ch10-q2"><span class="q-tag">随堂测验 2</span>
+    <h4>你的 DCF 给出估值区间 ¥80–120，现价 ¥92。按「区间思维+安全边际」，比较稳妥的表述是——</h4>
+    <div class="qopts">
+      <button class="qopt" data-correct="true" data-explain="对。区间思维承认假设的不确定；安全边际要求折价补偿这种不确定。具体折多少，写进你的 IPS。"><span class="letter">A</span><span>价格在区间内，但不足够折价——继续观察或小仓位</span></button>
+      <button class="qopt" data-correct="false" data-explain="把区间上界当「合理价」是自欺：DCF 上界由最乐观的假设堆出来。"><span class="letter">B</span><span>¥92 < ¥120 上界，明显低估，重仓</span></button>
+      <button class="qopt" data-correct="false" data-explain="把单点估值当天真是另一方向的错误：模型输出的是区间，不是预言。"><span class="letter">C</span><span>模型算出就是 100，¥92 即安全边际 8%，执行</span></button>
+      <button class="qopt" data-correct="false" data-explain="价格在区间内=「假设能自洽」，与「值得买」之间还差安全边际与你对假设的信心。"><span class="letter">D</span><span>区间思维说明估值没用，放弃分析</span></button>
+    </div><div class="qfeedback"></div>
+  </div>
+</section>
+
+<!-- ============ SEC 5 小结 ============ -->
+<section class="chapter-section" id="sec-5">
+  <h2>本章小结</h2>
+  <div class="summary-grid">
+    <div class="summary-card"><h5>天平思维</h5><p>价格是市场每秒的成交，价值是你的假设。回报取决于你在天平哪侧按下买入键。</p></div>
+    <div class="summary-card"><h5>PE 要配语境</h5><p>PE 只回答「贵不贵」。低可能是陷阱，高可能是合理预期——永远先问为什么。</p></div>
+    <div class="summary-card"><h5>未来的钱要打折</h5><p>DCF 的灵魂：越远越不确定的钱，折扣越深。假设一改，估值立刻改写。</p></div>
+    <div class="summary-card"><h5>预期差主导短期</h5><p>好公司也会跌——只要业绩低于「打包进价格」的预期。安全边际是给错误的保险。</p></div>
+  </div>
+</section>
+
+<div class="chapter-end">
+  <div>
+    <div class="kicker">CHAPTER 10 DONE</div>
+    <h3 style="font:600 22px var(--serif)">会估值了，下一步管住那个「以为会估值」的自己。</h3>
+    <p class="end-note">投资心理——六大偏差与行为护栏：知道偏差的名字，不能免疫；装上护栏可以。</p>
+    <button class="btn primary" data-complete="10" data-next="ch11.html">标记第 10 章完成</button>
+  </div>
+  <div class="pn-nav">
+    <a class="pn-card" href="ch09.html"><small>← PREV</small><b>第 9 章 · 基金与 ETF</b></a>
+    <a class="pn-card next" href="ch11.html"><small>NEXT →</small><b>第 11 章 · 投资心理</b></a>
+  </div>
+</div>
+</article>
+
+<aside class="toc">
+  <div class="toc-panel">
+    <h4>本页目录</h4>
+    <nav class="toc-nav">
+      <a href="#sec-1"><i>01</i>价格 vs 价值</a>
+      <a href="#sec-2"><i>02</i>PE 探针</a>
+      <a href="#sec-3"><i>03</i>DCF 打折器</a>
+      <a href="#sec-4"><i>04</i>好公司≠好股票</a>
+      <a href="#sec-5"><i>05</i>本章小结</a>
+    </nav>
+  </div>
+  <div class="toc-panel">
+    <h4>课程进度</h4>
+    <div class="pbar"><i data-progressbar></i></div>
+    <p class="ptext">已完成 <b data-progress>0 / 12</b> 章</p>
+  </div>
+  <div class="toc-panel">
+    <h4>快速跳转</h4>
+    <nav class="toc-nav">
+      <a href="ch09.html"><i>09</i>上一课 · 基金与 ETF</a>
+      <a href="ch11.html"><i>11</i>下一课 · 投资心理</a>
+    </nav>
+  </div>
+</aside>
+</div>
+
+<div class="wrap disclaimer"><b>重要说明｜仅为一般金融教育</b>本站不构成投资、税务或法律建议，不推荐任何证券或买卖时点，不承诺收益。文中价格与估值均为教学假设，不指向任何真实公司。</div>
+</main>
+<footer class="footer"><div class="wrap frow">
+  <span class="fbrand"><span class="brandmark" style="width:30px;height:30px;font-size:14px;border-radius:9px">慢</span>慢慢投资 v2 · 第 10 章</span>
+  <span>进度保存在本机浏览器</span>
+  <a href="index.html">回课程地图 →</a>
+</div></footer>
+<div class="toast" role="status"></div>
+<script src="app.js"></script>
+<script>
+/* PE 解读器联动 */
+const peCallout = document.getElementById('peCallout');
+function paintPe(){
+  const price = window.VARS.price ?? 100;
+  const pe = price/10;
+  let html;
+  if (pe < 15) html = '<b>解读</b>：PE '+pe.toFixed(1)+' 倍——<b style="color:var(--mint)">市场预期偏低</b>。可能便宜，也可能在为盈利下滑定价：先查原因再谈机会。';
+  else if (pe <= 30) html = '<b>解读</b>：PE '+pe.toFixed(1)+' 倍——<b style="color:var(--blue)">中性区间</b>。贵不贵取决于盈利接下来走向，而不是这个数字本身。';
+  else html = '<b>解读</b>：PE '+pe.toFixed(1)+' 倍——<b style="color:var(--coral)">市场塞进了很高的增长预期</b>。要么是为真成长买单，要么是为情绪买单：拿证据说话。';
+  peCallout.innerHTML = html;
+}
+window.APP.onVar(name=>{ if(name==='price') paintPe(); });
+paintPe();
+</script>
+</body></html>
